@@ -20736,8 +20736,6 @@ markdownpart	libQt6Widgets.so.6	qt6
 markdownpart	libQt6Xml.so.6	qt6
 markdownpart	libstdc++.so.6	aaa_libraries
 markdownpart	libstdc++.so.6	gcc-g++
-marknote	ld-linux-x86-64.so.2	aaa_glibc-solibs
-marknote	ld-linux-x86-64.so.2	glibc
 marknote	libc.so.6	aaa_glibc-solibs
 marknote	libc.so.6	glibc
 marknote	libgcc_s.so.1	aaa_libraries
@@ -20747,6 +20745,7 @@ marknote	libKF6ColorScheme.so.6	kcolorscheme
 marknote	libKF6ConfigCore.so.6	kconfig
 marknote	libKF6ConfigGui.so.6	kconfig
 marknote	libKF6CoreAddons.so.6	kcoreaddons
+marknote	libKF6GuiAddons.so.6	kguiaddons
 marknote	libKF6I18nQml.so.6	ki18n
 marknote	libKF6I18n.so.6	ki18n
 marknote	libKF6IconThemes.so.6	kiconthemes
@@ -27030,6 +27029,8 @@ sddm	libxcb.so.1	libxcb
 sddm	libxcb-xkb.so.1	libxcb
 SDL2_gfx	libc.so.6	aaa_glibc-solibs
 SDL2_gfx	libc.so.6	glibc
+SDL2_gfx	libm.so.6	aaa_glibc-solibs
+SDL2_gfx	libm.so.6	glibc
 SDL2_gfx	libSDL2-2.0.so.0	SDL2
 SDL2_image	libc.so.6	aaa_glibc-solibs
 SDL2_image	libc.so.6	glibc

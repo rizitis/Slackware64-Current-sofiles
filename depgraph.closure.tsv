@@ -253,11 +253,13 @@ PyQt6	libXau	lib
 PyQt6	libXdmcp	lib
 PyQt6	libXext	lib
 PyQt6	libasyncns	lib
+PyQt6	libdrm	lib
 PyQt6	libglvnd	linked
 PyQt6	libogg	lib
 PyQt6	libproxy	lib
 PyQt6	libsndfile	lib
 PyQt6	liburing	lib
+PyQt6	libva	lib
 PyQt6	libvorbis	lib
 PyQt6	libxcb	lib
 PyQt6	mpg123	lib
@@ -809,6 +811,7 @@ akonadi-contacts	libXfixes	lib
 akonadi-contacts	libasyncns	lib
 akonadi-contacts	libcanberra	lib
 akonadi-contacts	libdmtx	lib
+akonadi-contacts	libdrm	lib
 akonadi-contacts	libglvnd	linked
 akonadi-contacts	libimobiledevice	lib
 akonadi-contacts	libimobiledevice-glue	lib
@@ -818,6 +821,7 @@ akonadi-contacts	libproxy	lib
 akonadi-contacts	libsndfile	lib
 akonadi-contacts	liburing	lib
 akonadi-contacts	libusbmuxd	lib
+akonadi-contacts	libva	lib
 akonadi-contacts	libvorbis	lib
 akonadi-contacts	libxcb	lib
 akonadi-contacts	mpg123	lib
@@ -1749,6 +1753,7 @@ amarok	libXext	lib
 amarok	libXfixes	lib
 amarok	libasyncns	lib
 amarok	libcanberra	lib
+amarok	libdrm	lib
 amarok	libgcrypt	lib
 amarok	libglvnd	lib
 amarok	libgpod	linked
@@ -1761,6 +1766,7 @@ amarok	libproxy	lib
 amarok	libsndfile	lib
 amarok	liburing	lib
 amarok	libusbmuxd	lib
+amarok	libva	lib
 amarok	libvorbis	lib
 amarok	libxcb	lib
 amarok	libxml2	lib
@@ -2417,6 +2423,7 @@ audex	libasyncns	lib
 audex	libcanberra	lib
 audex	libcdio	linked
 audex	libcdio-paranoia	linked
+audex	libdrm	lib
 audex	libglvnd	linked
 audex	libimobiledevice	lib
 audex	libimobiledevice-glue	lib
@@ -2427,6 +2434,7 @@ audex	libproxy	lib
 audex	libsndfile	lib
 audex	liburing	lib
 audex	libusbmuxd	lib
+audex	libva	lib
 audex	libvorbis	lib
 audex	libxcb	lib
 audex	mpg123	lib
@@ -2831,11 +2839,13 @@ blinken	libXau	lib
 blinken	libXdmcp	lib
 blinken	libXext	lib
 blinken	libasyncns	lib
+blinken	libdrm	lib
 blinken	libglvnd	linked
 blinken	libogg	lib
 blinken	libproxy	lib
 blinken	libsndfile	lib
 blinken	liburing	lib
+blinken	libva	lib
 blinken	libvorbis	lib
 blinken	libxcb	lib
 blinken	mpg123	lib
@@ -3582,6 +3592,7 @@ calligraplan	libXext	linked
 calligraplan	libXfixes	lib
 calligraplan	libasyncns	lib
 calligraplan	libcanberra	lib
+calligraplan	libdrm	lib
 calligraplan	libglvnd	linked
 calligraplan	libical	lib
 calligraplan	libimobiledevice	lib
@@ -3592,6 +3603,7 @@ calligraplan	libproxy	lib
 calligraplan	libsndfile	lib
 calligraplan	liburing	lib
 calligraplan	libusbmuxd	lib
+calligraplan	libva	lib
 calligraplan	libvorbis	lib
 calligraplan	libxcb	lib
 calligraplan	mpg123	lib
@@ -4616,6 +4628,7 @@ dolphin-plugins	libXext	lib
 dolphin-plugins	libXfixes	lib
 dolphin-plugins	libasyncns	lib
 dolphin-plugins	libcanberra	lib
+dolphin-plugins	libdrm	lib
 dolphin-plugins	libglvnd	linked
 dolphin-plugins	libimobiledevice	lib
 dolphin-plugins	libimobiledevice-glue	lib
@@ -4625,6 +4638,7 @@ dolphin-plugins	libproxy	lib
 dolphin-plugins	libsndfile	lib
 dolphin-plugins	liburing	lib
 dolphin-plugins	libusbmuxd	lib
+dolphin-plugins	libva	lib
 dolphin-plugins	libvorbis	lib
 dolphin-plugins	libxcb	lib
 dolphin-plugins	mpg123	lib
@@ -4697,6 +4711,7 @@ dolphin	libXext	lib
 dolphin	libXfixes	lib
 dolphin	libasyncns	lib
 dolphin	libcanberra	lib
+dolphin	libdrm	lib
 dolphin	libglvnd	linked
 dolphin	libimobiledevice	lib
 dolphin	libimobiledevice-glue	lib
@@ -4706,6 +4721,7 @@ dolphin	libproxy	lib
 dolphin	libsndfile	lib
 dolphin	liburing	lib
 dolphin	libusbmuxd	lib
+dolphin	libva	lib
 dolphin	libvorbis	lib
 dolphin	libxcb	lib
 dolphin	lmdb	lib
@@ -5019,6 +5035,7 @@ elisa	libXext	lib
 elisa	libXfixes	lib
 elisa	libasyncns	lib
 elisa	libcanberra	lib
+elisa	libdrm	lib
 elisa	libglvnd	linked
 elisa	libimobiledevice	lib
 elisa	libimobiledevice-glue	lib
@@ -5028,6 +5045,7 @@ elisa	libproxy	lib
 elisa	libsndfile	lib
 elisa	liburing	lib
 elisa	libusbmuxd	lib
+elisa	libva	lib
 elisa	libvorbis	lib
 elisa	libxcb	lib
 elisa	mpg123	lib
@@ -6744,11 +6762,13 @@ gcompris-qt	libXau	lib
 gcompris-qt	libXdmcp	lib
 gcompris-qt	libXext	lib
 gcompris-qt	libasyncns	lib
+gcompris-qt	libdrm	lib
 gcompris-qt	libglvnd	linked
 gcompris-qt	libogg	lib
 gcompris-qt	libproxy	lib
 gcompris-qt	libsndfile	lib
 gcompris-qt	liburing	lib
+gcompris-qt	libva	lib
 gcompris-qt	libvorbis	lib
 gcompris-qt	libxcb	lib
 gcompris-qt	mpg123	lib
@@ -9108,6 +9128,7 @@ gwenview	libXfixes	lib
 gwenview	libasyncns	lib
 gwenview	libcanberra	lib
 gwenview	libdeflate	lib
+gwenview	libdrm	lib
 gwenview	libglvnd	linked
 gwenview	libimobiledevice	lib
 gwenview	libimobiledevice-glue	lib
@@ -9118,6 +9139,7 @@ gwenview	libproxy	lib
 gwenview	libsndfile	lib
 gwenview	liburing	lib
 gwenview	libusbmuxd	lib
+gwenview	libva	lib
 gwenview	libvorbis	lib
 gwenview	libwebp	lib
 gwenview	libxcb	lib
@@ -10161,6 +10183,7 @@ juk	libXext	lib
 juk	libXfixes	lib
 juk	libasyncns	lib
 juk	libcanberra	lib
+juk	libdrm	lib
 juk	libglvnd	linked
 juk	libimobiledevice	lib
 juk	libimobiledevice-glue	lib
@@ -10170,6 +10193,7 @@ juk	libproxy	lib
 juk	libsndfile	lib
 juk	liburing	lib
 juk	libusbmuxd	lib
+juk	libva	lib
 juk	libvorbis	lib
 juk	libxcb	lib
 juk	mpg123	lib
@@ -10488,6 +10512,7 @@ kaddressbook	libXfixes	lib
 kaddressbook	libasyncns	lib
 kaddressbook	libcanberra	lib
 kaddressbook	libdmtx	lib
+kaddressbook	libdrm	lib
 kaddressbook	libgcrypt	lib
 kaddressbook	libglvnd	linked
 kaddressbook	libimobiledevice	lib
@@ -10500,6 +10525,7 @@ kaddressbook	libsecret	lib
 kaddressbook	libsndfile	lib
 kaddressbook	liburing	lib
 kaddressbook	libusbmuxd	lib
+kaddressbook	libva	lib
 kaddressbook	libvorbis	lib
 kaddressbook	libxcb	lib
 kaddressbook	mpg123	lib
@@ -10906,6 +10932,7 @@ kalzium	libXext	lib
 kalzium	libXfixes	lib
 kalzium	libasyncns	lib
 kalzium	libcanberra	lib
+kalzium	libdrm	lib
 kalzium	libglvnd	linked
 kalzium	libimobiledevice	lib
 kalzium	libimobiledevice-glue	lib
@@ -10915,6 +10942,7 @@ kalzium	libproxy	lib
 kalzium	libsndfile	lib
 kalzium	liburing	lib
 kalzium	libusbmuxd	lib
+kalzium	libva	lib
 kalzium	libvorbis	lib
 kalzium	libxcb	lib
 kalzium	mpg123	lib
@@ -11086,12 +11114,14 @@ kanagram	libXau	lib
 kanagram	libXdmcp	lib
 kanagram	libXext	lib
 kanagram	libasyncns	lib
+kanagram	libdrm	lib
 kanagram	libglvnd	linked
 kanagram	libkeduvocdocument	linked
 kanagram	libogg	lib
 kanagram	libproxy	lib
 kanagram	libsndfile	lib
 kanagram	liburing	lib
+kanagram	libva	lib
 kanagram	libvorbis	lib
 kanagram	libxcb	lib
 kanagram	mpg123	lib
@@ -11265,6 +11295,7 @@ kasts	libXdmcp	lib
 kasts	libXext	lib
 kasts	libXfixes	lib
 kasts	libasyncns	lib
+kasts	libdrm	lib
 kasts	libgcrypt	lib
 kasts	libglvnd	linked
 kasts	libogg	lib
@@ -11272,6 +11303,7 @@ kasts	libproxy	lib
 kasts	libsecret	lib
 kasts	libsndfile	lib
 kasts	liburing	lib
+kasts	libva	lib
 kasts	libvorbis	lib
 kasts	libxcb	lib
 kasts	mpg123	lib
@@ -11346,6 +11378,7 @@ kate	libXfixes	lib
 kate	libassuan	lib
 kate	libasyncns	lib
 kate	libcanberra	lib
+kate	libdrm	lib
 kate	libgcrypt	lib
 kate	libglvnd	linked
 kate	libimobiledevice	lib
@@ -11357,6 +11390,7 @@ kate	libsecret	lib
 kate	libsndfile	lib
 kate	liburing	lib
 kate	libusbmuxd	lib
+kate	libva	lib
 kate	libvorbis	lib
 kate	libxcb	lib
 kate	mpg123	lib
@@ -11594,12 +11628,14 @@ kblackbox	libXau	lib
 kblackbox	libXdmcp	lib
 kblackbox	libXext	lib
 kblackbox	libasyncns	lib
+kblackbox	libdrm	lib
 kblackbox	libglvnd	linked
 kblackbox	libkdegames	linked
 kblackbox	libogg	lib
 kblackbox	libproxy	lib
 kblackbox	libsndfile	lib
 kblackbox	liburing	lib
+kblackbox	libva	lib
 kblackbox	libvorbis	lib
 kblackbox	libxcb	lib
 kblackbox	mpg123	lib
@@ -13149,6 +13185,7 @@ kdeconnect-kde	libXi	lib
 kdeconnect-kde	libXtst	linked
 kdeconnect-kde	libasyncns	lib
 kdeconnect-kde	libcanberra	lib
+kdeconnect-kde	libdrm	lib
 kdeconnect-kde	libei	linked
 kdeconnect-kde	libevdev	linked
 kdeconnect-kde	libfakekey	linked
@@ -13161,6 +13198,7 @@ kdeconnect-kde	libproxy	lib
 kdeconnect-kde	libsndfile	lib
 kdeconnect-kde	liburing	lib
 kdeconnect-kde	libusbmuxd	lib
+kdeconnect-kde	libva	lib
 kdeconnect-kde	libvorbis	lib
 kdeconnect-kde	libxcb	lib
 kdeconnect-kde	modemmanager-qt	linked
@@ -14261,6 +14299,7 @@ kdev-python	libXext	lib
 kdev-python	libXfixes	lib
 kdev-python	libasyncns	lib
 kdev-python	libcanberra	lib
+kdev-python	libdrm	lib
 kdev-python	libglvnd	linked
 kdev-python	libimobiledevice	lib
 kdev-python	libimobiledevice-glue	lib
@@ -14270,6 +14309,7 @@ kdev-python	libproxy	lib
 kdev-python	libsndfile	lib
 kdev-python	liburing	lib
 kdev-python	libusbmuxd	lib
+kdev-python	libva	lib
 kdev-python	libvorbis	lib
 kdev-python	libxcb	lib
 kdev-python	mpg123	lib
@@ -14581,6 +14621,7 @@ kdialog	libXext	lib
 kdialog	libXfixes	lib
 kdialog	libasyncns	lib
 kdialog	libcanberra	lib
+kdialog	libdrm	lib
 kdialog	libglvnd	linked
 kdialog	libimobiledevice	lib
 kdialog	libimobiledevice-glue	lib
@@ -14590,6 +14631,7 @@ kdialog	libproxy	lib
 kdialog	libsndfile	lib
 kdialog	liburing	lib
 kdialog	libusbmuxd	lib
+kdialog	libva	lib
 kdialog	libvorbis	lib
 kdialog	libxcb	lib
 kdialog	mpg123	lib
@@ -15705,6 +15747,7 @@ kgpg	libXfixes	lib
 kgpg	libasyncns	lib
 kgpg	libcanberra	lib
 kgpg	libdmtx	lib
+kgpg	libdrm	lib
 kgpg	libglvnd	linked
 kgpg	libimobiledevice	lib
 kgpg	libimobiledevice-glue	lib
@@ -15714,6 +15757,7 @@ kgpg	libproxy	lib
 kgpg	libsndfile	lib
 kgpg	liburing	lib
 kgpg	libusbmuxd	lib
+kgpg	libva	lib
 kgpg	libvorbis	lib
 kgpg	libxcb	lib
 kgpg	mpg123	lib
@@ -16250,11 +16294,13 @@ kid3	libXau	lib
 kid3	libXdmcp	lib
 kid3	libXext	lib
 kid3	libasyncns	lib
+kid3	libdrm	lib
 kid3	libglvnd	linked
 kid3	libogg	linked
 kid3	libproxy	lib
 kid3	libsndfile	lib
 kid3	liburing	lib
+kid3	libva	lib
 kid3	libvorbis	linked
 kid3	libxcb	lib
 kid3	mpg123	lib
@@ -16316,6 +16362,7 @@ kidentitymanagement	libXext	lib
 kidentitymanagement	libXfixes	lib
 kidentitymanagement	libasyncns	lib
 kidentitymanagement	libcanberra	lib
+kidentitymanagement	libdrm	lib
 kidentitymanagement	libglvnd	linked
 kidentitymanagement	libimobiledevice	lib
 kidentitymanagement	libimobiledevice-glue	lib
@@ -16325,6 +16372,7 @@ kidentitymanagement	libproxy	lib
 kidentitymanagement	libsndfile	lib
 kidentitymanagement	liburing	lib
 kidentitymanagement	libusbmuxd	lib
+kidentitymanagement	libva	lib
 kidentitymanagement	libvorbis	lib
 kidentitymanagement	libxcb	lib
 kidentitymanagement	mpg123	lib
@@ -16438,6 +16486,7 @@ kig	libXext	lib
 kig	libXfixes	lib
 kig	libasyncns	lib
 kig	libcanberra	lib
+kig	libdrm	lib
 kig	libglvnd	linked
 kig	libimobiledevice	lib
 kig	libimobiledevice-glue	lib
@@ -16447,6 +16496,7 @@ kig	libproxy	lib
 kig	libsndfile	lib
 kig	liburing	lib
 kig	libusbmuxd	lib
+kig	libva	lib
 kig	libvorbis	lib
 kig	libxcb	lib
 kig	mpg123	lib
@@ -16514,6 +16564,7 @@ kigo	libXext	lib
 kigo	libXfixes	lib
 kigo	libasyncns	lib
 kigo	libcanberra	lib
+kigo	libdrm	lib
 kigo	libglvnd	linked
 kigo	libimobiledevice	lib
 kigo	libimobiledevice-glue	lib
@@ -16524,6 +16575,7 @@ kigo	libproxy	lib
 kigo	libsndfile	lib
 kigo	liburing	lib
 kigo	libusbmuxd	lib
+kigo	libva	lib
 kigo	libvorbis	lib
 kigo	libxcb	lib
 kigo	mpg123	lib
@@ -16598,6 +16650,7 @@ kile	libassuan	lib
 kile	libasyncns	lib
 kile	libcanberra	lib
 kile	libdeflate	lib
+kile	libdrm	lib
 kile	libglvnd	linked
 kile	libimobiledevice	lib
 kile	libimobiledevice-glue	lib
@@ -16607,6 +16660,7 @@ kile	libproxy	lib
 kile	libsndfile	lib
 kile	liburing	lib
 kile	libusbmuxd	lib
+kile	libva	lib
 kile	libvorbis	lib
 kile	libwebp	lib
 kile	libxcb	lib
@@ -18088,11 +18142,13 @@ klettres	libXau	lib
 klettres	libXdmcp	lib
 klettres	libXext	lib
 klettres	libasyncns	lib
+klettres	libdrm	lib
 klettres	libglvnd	linked
 klettres	libogg	lib
 klettres	libproxy	lib
 klettres	libsndfile	lib
 klettres	liburing	lib
+klettres	libva	lib
 klettres	libvorbis	lib
 klettres	libxcb	lib
 klettres	mpg123	lib
@@ -18903,12 +18959,14 @@ kmines	libXau	lib
 kmines	libXdmcp	lib
 kmines	libXext	lib
 kmines	libasyncns	lib
+kmines	libdrm	lib
 kmines	libglvnd	linked
 kmines	libkdegames	linked
 kmines	libogg	lib
 kmines	libproxy	lib
 kmines	libsndfile	lib
 kmines	liburing	lib
+kmines	libva	lib
 kmines	libvorbis	lib
 kmines	libxcb	lib
 kmines	mpg123	lib
@@ -19095,11 +19153,13 @@ kmousetool	libXfixes	lib
 kmousetool	libXi	lib
 kmousetool	libXtst	linked
 kmousetool	libasyncns	lib
+kmousetool	libdrm	lib
 kmousetool	libglvnd	linked
 kmousetool	libogg	lib
 kmousetool	libproxy	lib
 kmousetool	libsndfile	lib
 kmousetool	liburing	lib
+kmousetool	libva	lib
 kmousetool	libvorbis	lib
 kmousetool	libxcb	lib
 kmousetool	mpg123	lib
@@ -19158,6 +19218,7 @@ kmouth	libXext	lib
 kmouth	libXfixes	lib
 kmouth	libasyncns	lib
 kmouth	libcanberra	lib
+kmouth	libdrm	lib
 kmouth	libglvnd	linked
 kmouth	libimobiledevice	lib
 kmouth	libimobiledevice-glue	lib
@@ -19167,6 +19228,7 @@ kmouth	libproxy	lib
 kmouth	libsndfile	lib
 kmouth	liburing	lib
 kmouth	libusbmuxd	lib
+kmouth	libva	lib
 kmouth	libvorbis	lib
 kmouth	libxcb	lib
 kmouth	mpg123	lib
@@ -19229,6 +19291,7 @@ kmplot	libXext	lib
 kmplot	libXfixes	lib
 kmplot	libasyncns	lib
 kmplot	libcanberra	lib
+kmplot	libdrm	lib
 kmplot	libglvnd	linked
 kmplot	libimobiledevice	lib
 kmplot	libimobiledevice-glue	lib
@@ -19238,6 +19301,7 @@ kmplot	libproxy	lib
 kmplot	libsndfile	lib
 kmplot	liburing	lib
 kmplot	libusbmuxd	lib
+kmplot	libva	lib
 kmplot	libvorbis	lib
 kmplot	libxcb	lib
 kmplot	mpg123	lib
@@ -19445,12 +19509,14 @@ knavalbattle	libXau	lib
 knavalbattle	libXdmcp	lib
 knavalbattle	libXext	lib
 knavalbattle	libasyncns	lib
+knavalbattle	libdrm	lib
 knavalbattle	libglvnd	linked
 knavalbattle	libkdegames	linked
 knavalbattle	libogg	lib
 knavalbattle	libproxy	lib
 knavalbattle	libsndfile	lib
 knavalbattle	liburing	lib
+knavalbattle	libva	lib
 knavalbattle	libvorbis	lib
 knavalbattle	libxcb	lib
 knavalbattle	mpg123	lib
@@ -19509,12 +19575,14 @@ knetwalk	libXau	lib
 knetwalk	libXdmcp	lib
 knetwalk	libXext	lib
 knetwalk	libasyncns	lib
+knetwalk	libdrm	lib
 knetwalk	libglvnd	linked
 knetwalk	libkdegames	linked
 knetwalk	libogg	lib
 knetwalk	libproxy	lib
 knetwalk	libsndfile	lib
 knetwalk	liburing	lib
+knetwalk	libva	lib
 knetwalk	libvorbis	lib
 knetwalk	libxcb	lib
 knetwalk	mpg123	lib
@@ -19661,6 +19729,7 @@ knights	libXau	lib
 knights	libXdmcp	lib
 knights	libXext	lib
 knights	libasyncns	lib
+knights	libdrm	lib
 knights	libglvnd	linked
 knights	libimobiledevice	lib
 knights	libimobiledevice-glue	lib
@@ -19671,6 +19740,7 @@ knights	libproxy	lib
 knights	libsndfile	lib
 knights	liburing	lib
 knights	libusbmuxd	lib
+knights	libva	lib
 knights	libvorbis	lib
 knights	libxcb	lib
 knights	mpg123	lib
@@ -19992,12 +20062,14 @@ kolf	libXdmcp	lib
 kolf	libXext	lib
 kolf	libasyncns	lib
 kolf	libcanberra	lib
+kolf	libdrm	lib
 kolf	libglvnd	linked
 kolf	libkdegames	linked
 kolf	libogg	lib
 kolf	libproxy	lib
 kolf	libsndfile	lib
 kolf	liburing	lib
+kolf	libva	lib
 kolf	libvorbis	lib
 kolf	libxcb	lib
 kolf	mpg123	lib
@@ -20130,6 +20202,7 @@ kolourpaint	libassuan	lib
 kolourpaint	libasyncns	lib
 kolourpaint	libcanberra	lib
 kolourpaint	libdeflate	lib
+kolourpaint	libdrm	lib
 kolourpaint	libexif	lib
 kolourpaint	libglvnd	linked
 kolourpaint	libgphoto2	lib
@@ -20143,6 +20216,7 @@ kolourpaint	libproxy	lib
 kolourpaint	libsndfile	lib
 kolourpaint	liburing	lib
 kolourpaint	libusbmuxd	lib
+kolourpaint	libva	lib
 kolourpaint	libvorbis	lib
 kolourpaint	libwebp	lib
 kolourpaint	libxcb	lib
@@ -20216,6 +20290,7 @@ kompare	libXext	lib
 kompare	libXfixes	lib
 kompare	libasyncns	lib
 kompare	libcanberra	lib
+kompare	libdrm	lib
 kompare	libglvnd	linked
 kompare	libimobiledevice	lib
 kompare	libimobiledevice-glue	lib
@@ -20226,6 +20301,7 @@ kompare	libproxy	lib
 kompare	libsndfile	lib
 kompare	liburing	lib
 kompare	libusbmuxd	lib
+kompare	libva	lib
 kompare	libvorbis	lib
 kompare	libxcb	lib
 kompare	mpg123	lib
@@ -20477,6 +20553,7 @@ konsole	libXext	lib
 konsole	libXfixes	lib
 konsole	libasyncns	lib
 konsole	libcanberra	lib
+konsole	libdrm	lib
 konsole	libgcrypt	lib
 konsole	libglvnd	linked
 konsole	libimobiledevice	lib
@@ -20488,6 +20565,7 @@ konsole	libsndfile	lib
 konsole	libssh	linked
 konsole	liburing	lib
 konsole	libusbmuxd	lib
+konsole	libva	lib
 konsole	libvorbis	lib
 konsole	libxcb	lib
 konsole	mpg123	lib
@@ -20783,6 +20861,7 @@ konversation	libXext	lib
 konversation	libXfixes	lib
 konversation	libasyncns	lib
 konversation	libcanberra	lib
+konversation	libdrm	lib
 konversation	libglvnd	linked
 konversation	libimobiledevice	lib
 konversation	libimobiledevice-glue	lib
@@ -20792,6 +20871,7 @@ konversation	libproxy	lib
 konversation	libsndfile	lib
 konversation	liburing	lib
 konversation	libusbmuxd	lib
+konversation	libva	lib
 konversation	libvorbis	lib
 konversation	libxcb	lib
 konversation	mpg123	lib
@@ -21360,6 +21440,7 @@ kpimtextedit	libXext	lib
 kpimtextedit	libXfixes	lib
 kpimtextedit	libasyncns	lib
 kpimtextedit	libcanberra	lib
+kpimtextedit	libdrm	lib
 kpimtextedit	libglvnd	linked
 kpimtextedit	libimobiledevice	lib
 kpimtextedit	libimobiledevice-glue	lib
@@ -21369,6 +21450,7 @@ kpimtextedit	libproxy	lib
 kpimtextedit	libsndfile	lib
 kpimtextedit	liburing	lib
 kpimtextedit	libusbmuxd	lib
+kpimtextedit	libva	lib
 kpimtextedit	libvorbis	lib
 kpimtextedit	libxcb	lib
 kpimtextedit	mpg123	lib
@@ -22501,6 +22583,7 @@ krusader	libXext	lib
 krusader	libXfixes	lib
 krusader	libasyncns	lib
 krusader	libcanberra	lib
+krusader	libdrm	lib
 krusader	libglvnd	linked
 krusader	libimobiledevice	lib
 krusader	libimobiledevice-glue	lib
@@ -22510,6 +22593,7 @@ krusader	libproxy	lib
 krusader	libsndfile	lib
 krusader	liburing	lib
 krusader	libusbmuxd	lib
+krusader	libva	lib
 krusader	libvorbis	lib
 krusader	libxcb	lib
 krusader	mpg123	lib
@@ -22879,12 +22963,14 @@ ksirk	libXau	lib
 ksirk	libXdmcp	lib
 ksirk	libXext	lib
 ksirk	libasyncns	lib
+ksirk	libdrm	lib
 ksirk	libglvnd	linked
 ksirk	libkdegames	linked
 ksirk	libogg	lib
 ksirk	libproxy	lib
 ksirk	libsndfile	lib
 ksirk	liburing	lib
+ksirk	libva	lib
 ksirk	libvorbis	lib
 ksirk	libxcb	lib
 ksirk	mpg123	lib
@@ -23403,6 +23489,7 @@ ksystemlog	libXext	lib
 ksystemlog	libXfixes	lib
 ksystemlog	libasyncns	lib
 ksystemlog	libcanberra	lib
+ksystemlog	libdrm	lib
 ksystemlog	libglvnd	linked
 ksystemlog	libimobiledevice	lib
 ksystemlog	libimobiledevice-glue	lib
@@ -23412,6 +23499,7 @@ ksystemlog	libproxy	lib
 ksystemlog	libsndfile	lib
 ksystemlog	liburing	lib
 ksystemlog	libusbmuxd	lib
+ksystemlog	libva	lib
 ksystemlog	libvorbis	lib
 ksystemlog	libxcb	lib
 ksystemlog	mpg123	lib
@@ -23522,6 +23610,7 @@ kteatime	libXext	lib
 kteatime	libXfixes	lib
 kteatime	libasyncns	lib
 kteatime	libcanberra	lib
+kteatime	libdrm	lib
 kteatime	libglvnd	linked
 kteatime	libimobiledevice	lib
 kteatime	libimobiledevice-glue	lib
@@ -23531,6 +23620,7 @@ kteatime	libproxy	lib
 kteatime	libsndfile	lib
 kteatime	liburing	lib
 kteatime	libusbmuxd	lib
+kteatime	libva	lib
 kteatime	libvorbis	lib
 kteatime	libxcb	lib
 kteatime	mpg123	lib
@@ -23590,6 +23680,7 @@ ktextaddons	libXext	lib
 ktextaddons	libXfixes	lib
 ktextaddons	libasyncns	lib
 ktextaddons	libcanberra	lib
+ktextaddons	libdrm	lib
 ktextaddons	libgcrypt	lib
 ktextaddons	libglvnd	linked
 ktextaddons	libimobiledevice	lib
@@ -23601,6 +23692,7 @@ ktextaddons	libsecret	lib
 ktextaddons	libsndfile	lib
 ktextaddons	liburing	lib
 ktextaddons	libusbmuxd	lib
+ktextaddons	libva	lib
 ktextaddons	libvorbis	lib
 ktextaddons	libxcb	lib
 ktextaddons	mpg123	lib
@@ -23667,6 +23759,7 @@ ktexteditor	libXext	lib
 ktexteditor	libXfixes	lib
 ktexteditor	libasyncns	lib
 ktexteditor	libcanberra	lib
+ktexteditor	libdrm	lib
 ktexteditor	libglvnd	linked
 ktexteditor	libimobiledevice	lib
 ktexteditor	libimobiledevice-glue	lib
@@ -23676,6 +23769,7 @@ ktexteditor	libproxy	lib
 ktexteditor	libsndfile	lib
 ktexteditor	liburing	lib
 ktexteditor	libusbmuxd	lib
+ktexteditor	libva	lib
 ktexteditor	libvorbis	lib
 ktexteditor	libxcb	lib
 ktexteditor	mpg123	lib
@@ -23791,11 +23885,13 @@ ktextwidgets	libXau	lib
 ktextwidgets	libXdmcp	lib
 ktextwidgets	libXext	lib
 ktextwidgets	libasyncns	lib
+ktextwidgets	libdrm	lib
 ktextwidgets	libglvnd	linked
 ktextwidgets	libogg	lib
 ktextwidgets	libproxy	lib
 ktextwidgets	libsndfile	lib
 ktextwidgets	liburing	lib
+ktextwidgets	libva	lib
 ktextwidgets	libvorbis	lib
 ktextwidgets	libxcb	lib
 ktextwidgets	mpg123	lib
@@ -23945,12 +24041,14 @@ ktimetracker	libXdmcp	lib
 ktimetracker	libXext	lib
 ktimetracker	libXfixes	lib
 ktimetracker	libasyncns	lib
+ktimetracker	libdrm	lib
 ktimetracker	libglvnd	linked
 ktimetracker	libical	lib
 ktimetracker	libogg	lib
 ktimetracker	libproxy	lib
 ktimetracker	libsndfile	lib
 ktimetracker	liburing	lib
+ktimetracker	libva	lib
 ktimetracker	libvorbis	lib
 ktimetracker	libxcb	lib
 ktimetracker	mpg123	lib
@@ -24180,11 +24278,13 @@ ktouch	libXdmcp	lib
 ktouch	libXext	linked
 ktouch	libXfixes	lib
 ktouch	libasyncns	lib
+ktouch	libdrm	lib
 ktouch	libglvnd	linked
 ktouch	libogg	lib
 ktouch	libproxy	lib
 ktouch	libsndfile	lib
 ktouch	liburing	lib
+ktouch	libva	lib
 ktouch	libvorbis	lib
 ktouch	libxcb	linked
 ktouch	libxml2	linked
@@ -24244,12 +24344,14 @@ ktuberling	libXau	lib
 ktuberling	libXdmcp	lib
 ktuberling	libXext	lib
 ktuberling	libasyncns	lib
+ktuberling	libdrm	lib
 ktuberling	libglvnd	linked
 ktuberling	libkdegames	linked
 ktuberling	libogg	lib
 ktuberling	libproxy	lib
 ktuberling	libsndfile	lib
 ktuberling	liburing	lib
+ktuberling	libva	lib
 ktuberling	libvorbis	lib
 ktuberling	libxcb	lib
 ktuberling	mpg123	lib
@@ -24308,11 +24410,13 @@ kturtle	libXau	lib
 kturtle	libXdmcp	lib
 kturtle	libXext	lib
 kturtle	libasyncns	lib
+kturtle	libdrm	lib
 kturtle	libglvnd	linked
 kturtle	libogg	lib
 kturtle	libproxy	lib
 kturtle	libsndfile	lib
 kturtle	liburing	lib
+kturtle	libva	lib
 kturtle	libvorbis	lib
 kturtle	libxcb	lib
 kturtle	mpg123	lib
@@ -24633,6 +24737,7 @@ kwave	libXext	lib
 kwave	libXfixes	lib
 kwave	libasyncns	lib
 kwave	libcanberra	lib
+kwave	libdrm	lib
 kwave	libglvnd	linked
 kwave	libimobiledevice	lib
 kwave	libimobiledevice-glue	lib
@@ -24644,6 +24749,7 @@ kwave	libsamplerate	linked
 kwave	libsndfile	lib
 kwave	liburing	lib
 kwave	libusbmuxd	lib
+kwave	libva	lib
 kwave	libvorbis	linked
 kwave	libxcb	lib
 kwave	mpg123	lib
@@ -25096,12 +25202,14 @@ kwordquiz	libXau	lib
 kwordquiz	libXdmcp	lib
 kwordquiz	libXext	lib
 kwordquiz	libasyncns	lib
+kwordquiz	libdrm	lib
 kwordquiz	libglvnd	linked
 kwordquiz	libkeduvocdocument	linked
 kwordquiz	libogg	lib
 kwordquiz	libproxy	lib
 kwordquiz	libsndfile	lib
 kwordquiz	liburing	lib
+kwordquiz	libva	lib
 kwordquiz	libvorbis	lib
 kwordquiz	libxcb	lib
 kwordquiz	mpg123	lib
@@ -25301,6 +25409,7 @@ labplot	libassuan	lib
 labplot	libasyncns	lib
 labplot	libcanberra	lib
 labplot	libdeflate	lib
+labplot	libdrm	lib
 labplot	libglvnd	lib
 labplot	libimobiledevice	lib
 labplot	libimobiledevice-glue	lib
@@ -25310,6 +25419,7 @@ labplot	libproxy	lib
 labplot	libsndfile	lib
 labplot	liburing	lib
 labplot	libusbmuxd	lib
+labplot	libva	lib
 labplot	libvorbis	lib
 labplot	libwebp	lib
 labplot	libxcb	linked
@@ -26941,6 +27051,7 @@ libksane	libXrender	lib
 libksane	libassuan	lib
 libksane	libasyncns	lib
 libksane	libdeflate	lib
+libksane	libdrm	lib
 libksane	libexif	lib
 libksane	libglvnd	linked
 libksane	libgphoto2	lib
@@ -26949,6 +27060,7 @@ libksane	libogg	lib
 libksane	libproxy	lib
 libksane	libsndfile	lib
 libksane	liburing	lib
+libksane	libva	lib
 libksane	libvorbis	lib
 libksane	libwebp	lib
 libksane	libxcb	lib
@@ -28279,6 +28391,7 @@ lokalize	libXext	lib
 lokalize	libXfixes	lib
 lokalize	libasyncns	lib
 lokalize	libcanberra	lib
+lokalize	libdrm	lib
 lokalize	libglvnd	linked
 lokalize	libimobiledevice	lib
 lokalize	libimobiledevice-glue	lib
@@ -28288,6 +28401,7 @@ lokalize	libproxy	lib
 lokalize	libsndfile	lib
 lokalize	liburing	lib
 lokalize	libusbmuxd	lib
+lokalize	libva	lib
 lokalize	libvorbis	lib
 lokalize	libxcb	lib
 lokalize	mpg123	lib
@@ -28673,6 +28787,7 @@ mailimporter	libXext	lib
 mailimporter	libXfixes	lib
 mailimporter	libasyncns	lib
 mailimporter	libcanberra	lib
+mailimporter	libdrm	lib
 mailimporter	libglvnd	linked
 mailimporter	libimobiledevice	lib
 mailimporter	libimobiledevice-glue	lib
@@ -28682,6 +28797,7 @@ mailimporter	libproxy	lib
 mailimporter	libsndfile	lib
 mailimporter	liburing	lib
 mailimporter	libusbmuxd	lib
+mailimporter	libva	lib
 mailimporter	libvorbis	lib
 mailimporter	libxcb	lib
 mailimporter	mpg123	lib
@@ -28931,7 +29047,7 @@ marknote	kcolorscheme	linked
 marknote	kconfig	linked
 marknote	kcoreaddons	linked
 marknote	kcrash	lib
-marknote	kguiaddons	lib
+marknote	kguiaddons	linked
 marknote	ki18n	linked
 marknote	kiconthemes	linked
 marknote	kirigami-addons	linked
@@ -30512,6 +30628,7 @@ neochat	libXext	lib
 neochat	libXfixes	lib
 neochat	libasyncns	lib
 neochat	libcanberra	lib
+neochat	libdrm	lib
 neochat	libgcrypt	lib
 neochat	libglvnd	linked
 neochat	libimobiledevice	lib
@@ -30523,6 +30640,7 @@ neochat	libsecret	lib
 neochat	libsndfile	lib
 neochat	liburing	lib
 neochat	libusbmuxd	lib
+neochat	libva	lib
 neochat	libvorbis	lib
 neochat	libxcb	lib
 neochat	mpg123	lib
@@ -30952,6 +31070,7 @@ okular	libassuan	lib
 okular	libasyncns	lib
 okular	libcanberra	lib
 okular	libdeflate	lib
+okular	libdrm	lib
 okular	libglvnd	linked
 okular	libimobiledevice	lib
 okular	libimobiledevice-glue	lib
@@ -30964,6 +31083,7 @@ okular	libsndfile	lib
 okular	libspectre	linked
 okular	liburing	lib
 okular	libusbmuxd	lib
+okular	libva	lib
 okular	libvorbis	lib
 okular	libwebp	lib
 okular	libxcb	lib
@@ -32479,6 +32599,7 @@ pimcommon	libXfixes	lib
 pimcommon	libasyncns	lib
 pimcommon	libcanberra	lib
 pimcommon	libdmtx	lib
+pimcommon	libdrm	lib
 pimcommon	libgcrypt	lib
 pimcommon	libglvnd	linked
 pimcommon	libimobiledevice	lib
@@ -32491,6 +32612,7 @@ pimcommon	libsecret	lib
 pimcommon	libsndfile	lib
 pimcommon	liburing	lib
 pimcommon	libusbmuxd	lib
+pimcommon	libva	lib
 pimcommon	libvorbis	lib
 pimcommon	libxcb	lib
 pimcommon	mpg123	lib
@@ -33461,6 +33583,7 @@ plasma-sdk	libXext	lib
 plasma-sdk	libXfixes	lib
 plasma-sdk	libasyncns	lib
 plasma-sdk	libcanberra	lib
+plasma-sdk	libdrm	lib
 plasma-sdk	libglvnd	linked
 plasma-sdk	libimobiledevice	lib
 plasma-sdk	libimobiledevice-glue	lib
@@ -33471,6 +33594,7 @@ plasma-sdk	libproxy	lib
 plasma-sdk	libsndfile	lib
 plasma-sdk	liburing	lib
 plasma-sdk	libusbmuxd	lib
+plasma-sdk	libva	lib
 plasma-sdk	libvorbis	lib
 plasma-sdk	libxcb	lib
 plasma-sdk	mpg123	lib
@@ -33697,6 +33821,7 @@ plasma-workspace	libXtst	linked
 plasma-workspace	libasyncns	lib
 plasma-workspace	libcanberra	linked
 plasma-workspace	libdmtx	lib
+plasma-workspace	libdrm	lib
 plasma-workspace	libedit	lib
 plasma-workspace	libfyaml	lib
 plasma-workspace	libglvnd	linked
@@ -33713,6 +33838,7 @@ plasma-workspace	libqalculate	linked
 plasma-workspace	libsndfile	lib
 plasma-workspace	liburing	lib
 plasma-workspace	libusbmuxd	lib
+plasma-workspace	libva	lib
 plasma-workspace	libvorbis	lib
 plasma-workspace	libxcb	linked
 plasma-workspace	libxml2	lib
@@ -34191,11 +34317,13 @@ prison	libXdmcp	lib
 prison	libXext	lib
 prison	libasyncns	lib
 prison	libdmtx	linked
+prison	libdrm	lib
 prison	libglvnd	linked
 prison	libogg	lib
 prison	libproxy	lib
 prison	libsndfile	lib
 prison	liburing	lib
+prison	libva	lib
 prison	libvorbis	lib
 prison	libxcb	lib
 prison	mpg123	lib
@@ -35099,6 +35227,7 @@ qrca	libXfixes	lib
 qrca	libasyncns	lib
 qrca	libcanberra	lib
 qrca	libdmtx	lib
+qrca	libdrm	lib
 qrca	libglvnd	linked
 qrca	libimobiledevice	lib
 qrca	libimobiledevice-glue	lib
@@ -35108,6 +35237,7 @@ qrca	libproxy	lib
 qrca	libsndfile	lib
 qrca	liburing	lib
 qrca	libusbmuxd	lib
+qrca	libva	lib
 qrca	libvorbis	lib
 qrca	libxcb	lib
 qrca	mozilla-nss	lib
@@ -35617,6 +35747,7 @@ rocs	libXext	lib
 rocs	libXfixes	lib
 rocs	libasyncns	lib
 rocs	libcanberra	lib
+rocs	libdrm	lib
 rocs	libglvnd	linked
 rocs	libimobiledevice	lib
 rocs	libimobiledevice-glue	lib
@@ -35626,6 +35757,7 @@ rocs	libproxy	lib
 rocs	libsndfile	lib
 rocs	liburing	lib
 rocs	libusbmuxd	lib
+rocs	libva	lib
 rocs	libvorbis	lib
 rocs	libxcb	lib
 rocs	mpg123	lib
@@ -35689,7 +35821,6 @@ rust	coreutils	hint:exec
 rust	cyrus-sasl	lib
 rust	e2fsprogs	lib
 rust	libgit2	linked
-rust	libsecret	hint:dlopen
 rust	llvm	hint:import
 rust	nghttp2	lib
 rust	nghttp3	lib
@@ -36105,6 +36236,7 @@ skanlite	libassuan	lib
 skanlite	libasyncns	lib
 skanlite	libcanberra	lib
 skanlite	libdeflate	lib
+skanlite	libdrm	lib
 skanlite	libexif	lib
 skanlite	libglvnd	linked
 skanlite	libgphoto2	lib
@@ -36118,6 +36250,7 @@ skanlite	libproxy	lib
 skanlite	libsndfile	lib
 skanlite	liburing	lib
 skanlite	libusbmuxd	lib
+skanlite	libva	lib
 skanlite	libvorbis	lib
 skanlite	libwebp	lib
 skanlite	libxcb	lib
@@ -36814,6 +36947,7 @@ step	libXext	lib
 step	libXfixes	lib
 step	libasyncns	lib
 step	libcanberra	lib
+step	libdrm	lib
 step	libglvnd	linked
 step	libimobiledevice	lib
 step	libimobiledevice-glue	lib
@@ -36824,6 +36958,7 @@ step	libqalculate	linked
 step	libsndfile	lib
 step	liburing	lib
 step	libusbmuxd	lib
+step	libva	lib
 step	libvorbis	lib
 step	libxcb	lib
 step	libxml2	lib
@@ -37110,11 +37245,13 @@ sweeper	libXau	lib
 sweeper	libXdmcp	lib
 sweeper	libXext	lib
 sweeper	libasyncns	lib
+sweeper	libdrm	lib
 sweeper	libglvnd	linked
 sweeper	libogg	lib
 sweeper	libproxy	lib
 sweeper	libsndfile	lib
 sweeper	liburing	lib
+sweeper	libva	lib
 sweeper	libvorbis	lib
 sweeper	libxcb	lib
 sweeper	mpg123	lib
@@ -37598,6 +37735,7 @@ tokodon	libXext	lib
 tokodon	libXfixes	lib
 tokodon	libasyncns	lib
 tokodon	libcanberra	lib
+tokodon	libdrm	lib
 tokodon	libgcrypt	lib
 tokodon	libglvnd	linked
 tokodon	libimobiledevice	lib
@@ -37609,6 +37747,7 @@ tokodon	libsecret	lib
 tokodon	libsndfile	lib
 tokodon	liburing	lib
 tokodon	libusbmuxd	lib
+tokodon	libva	lib
 tokodon	libvorbis	lib
 tokodon	libxcb	lib
 tokodon	mpg123	lib
@@ -37803,6 +37942,7 @@ umbrello	libXext	lib
 umbrello	libXfixes	lib
 umbrello	libasyncns	lib
 umbrello	libcanberra	lib
+umbrello	libdrm	lib
 umbrello	libglvnd	linked
 umbrello	libimobiledevice	lib
 umbrello	libimobiledevice-glue	lib
@@ -37812,6 +37952,7 @@ umbrello	libproxy	lib
 umbrello	libsndfile	lib
 umbrello	liburing	lib
 umbrello	libusbmuxd	lib
+umbrello	libva	lib
 umbrello	libvorbis	lib
 umbrello	libxcb	lib
 umbrello	libxml2	linked
@@ -41068,11 +41209,13 @@ zxing-cpp	libXau	lib
 zxing-cpp	libXdmcp	lib
 zxing-cpp	libXext	lib
 zxing-cpp	libasyncns	lib
+zxing-cpp	libdrm	lib
 zxing-cpp	libglvnd	linked
 zxing-cpp	libogg	lib
 zxing-cpp	libproxy	lib
 zxing-cpp	libsndfile	lib
 zxing-cpp	liburing	lib
+zxing-cpp	libva	lib
 zxing-cpp	libvorbis	lib
 zxing-cpp	libxcb	lib
 zxing-cpp	mpg123	lib

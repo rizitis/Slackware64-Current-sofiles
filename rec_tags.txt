@@ -875,6 +875,7 @@ markdownpart
 marknote
 massif-visualizer
 mbox-importer
+md4qt
 merkuro
 messagelib
 milou

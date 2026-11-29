@@ -3,9 +3,9 @@ libc.so.6
 libcurl.so.4
 libgcc_s.so.1
 libgit2.so.1.9
-libLLVM.so.23.1-rust-1.100.0-stable
+libLLVM.so.23.1-rust-1.100.1-stable
 libm.so.6
-librustc_driver-ea457c8e2ac7e54b.so
+librustc_driver-e722c83b72a96cf2.so
 libssl.so.3
 libstdc++.so.6
 libz.so.1

@@ -875,6 +875,7 @@ kde/markdownpart
 kde/marknote
 kde/massif-visualizer
 kde/mbox-importer
+kde/md4qt
 kde/merkuro
 kde/messagelib
 kde/milou

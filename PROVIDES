@@ -2334,7 +2334,7 @@ lib-linux.so clisp
 liblldbIntelFeatures.so.23.1 llvm
 liblldb.so.23.1 llvm
 libLLVM.so.23.1 llvm
-libLLVM.so.23.1-rust-1.100.0-stable rust
+libLLVM.so.23.1-rust-1.100.1-stable rust
 libLLVMSPIRVLib.so.23.1 spirv-llvm-translator
 liblmdb.so.1 lmdb
 liblog4cplus-2.2.so.11 log4cplus
@@ -2572,7 +2572,7 @@ libnsssysinit.so mozilla-nss
 libnssutil3.so mozilla-nss
 libnss_winbind.so.2 samba
 libnss_wins.so.2 samba
-libntfs-3g.so.91 ntfs-3g
+libntfs-3g.so.92 ntfs-3g
 libntlm.so.3 cyrus-sasl
 libnutclient.so.2 nut
 libnutclientstub.so.1 nut
@@ -3247,7 +3247,7 @@ librt.so.1 glibc
 librttr_core.so.0.9.6 rttr
 libruby.so.4.0 ruby
 librunnermodelplugin.so krunner5
-librustc_driver-ea457c8e2ac7e54b.so rust
+librustc_driver-e722c83b72a96cf2.so rust
 libRusticlOpenCL.so.1 mesa
 librva.so normalize
 libsamba3-util-private-samba.so samba
@@ -3419,7 +3419,7 @@ libssr-glinject.so ssr
 libss.so.2 e2fsprogs
 libstable-sort-private-samba.so samba
 libstartup-notification-1.so.0 startup-notification
-libstd-c391c9e4c4ea3bcb.so rust
+libstd-792ee9929a94c1ca.so rust
 libstdc++.so.5 aaa_libraries
 libstdc++.so.6 aaa_libraries
 libstdc++.so.6 gcc-g++
