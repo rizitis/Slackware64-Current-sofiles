@@ -683,7 +683,7 @@ seamonkey	dlopen	libSM.so.6	libSM	guess
 seamonkey	dlopen	libspeechd.so.2	speech-dispatcher	guess
 seamonkey	dlopen	libudev.so.1	aaa_libraries	guess
 seamonkey	dlopen	libXss.so.1	libXScrnSaver	guess
-shadow	exec	/usr/bin/btrfs	btrfs-progs	guess
+shadow	exec	/usr/bin/env	coreutils	guess
 shadow	exec	/usr/bin/nscd	glibc	guess
 sip	import	packaging	python-packaging	guess
 sip	import	setuptools	python-setuptools	guess

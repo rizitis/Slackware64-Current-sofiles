@@ -1,12 +1,11 @@
 libavcodec.so.63
-libavdevice.so.63
 libavfilter.so.12
 libavformat.so.63
 libavutil.so.61
 libc.so.6
-libdigikamcore.so.9.1.0
-libdigikamdatabase.so.9.1.0
-libdigikamgui.so.9.1.0
+libdigikamcore.so.9.2.0
+libdigikamdatabase.so.9.2.0
+libdigikamgui.so.9.2.0
 libexiv2.so.28
 libexpat.so.1
 libexslt.so.0
@@ -48,6 +47,7 @@ libKF6SonnetCore.so.6
 libKF6SonnetUi.so.6
 libKF6TextTemplate.so.6
 libKF6ThreadWeaver.so.6
+libKF6Wallet.so.6
 libKF6WidgetsAddons.so.6
 libKF6WindowSystem.so.6
 libKF6XmlGui.so.6
@@ -98,7 +98,6 @@ libQt6Widgets.so.6
 libQt6Xml.so.6
 libSM.so.6
 libstdc++.so.6
-libswresample.so.7
 libswscale.so.10
 libtiff.so.6
 libusb-1.0.so.0

@@ -4375,7 +4375,6 @@ digikam	ffmpeg	linked
 digikam	fftw	lib
 digikam	flac	lib
 digikam	fontconfig	lib
-digikam	freeglut	lib
 digikam	freetype	lib
 digikam	fribidi	lib
 digikam	gcc-gfortran	lib
@@ -4423,7 +4422,7 @@ digikam	kservice	linked
 digikam	ktextaddons	lib
 digikam	ktexttemplate	linked
 digikam	ktextwidgets	lib
-digikam	kwallet	lib
+digikam	kwallet	linked
 digikam	kwidgetsaddons	linked
 digikam	kwindowsystem	linked
 digikam	kxmlgui	linked
@@ -4439,20 +4438,14 @@ digikam	libXdamage	lib
 digikam	libXdmcp	lib
 digikam	libXext	linked
 digikam	libXfixes	lib
-digikam	libXi	lib
 digikam	libXrandr	lib
 digikam	libXrender	lib
 digikam	libXt	lib
-digikam	libXv	lib
-digikam	libXxf86vm	lib
 digikam	libass	lib
 digikam	libassuan	lib
 digikam	libasyncns	lib
 digikam	libbluray	lib
-digikam	libcaca	lib
 digikam	libcanberra	lib
-digikam	libcdio	lib
-digikam	libcdio-paranoia	lib
 digikam	libdeflate	lib
 digikam	libdrm	lib
 digikam	libexif	lib
@@ -4496,7 +4489,6 @@ digikam	nghttp2	lib
 digikam	nghttp3	lib
 digikam	ngtcp2	lib
 digikam	ocl-icd	lib
-digikam	openal-soft	lib
 digikam	openblas	lib
 digikam	opencv	linked
 digikam	openexr	lib
@@ -29063,6 +29055,7 @@ marknote	libglvnd	linked
 marknote	libproxy	lib
 marknote	liburing	lib
 marknote	libxcb	lib
+marknote	md4qt	linked
 marknote	nghttp2	lib
 marknote	nghttp3	lib
 marknote	ngtcp2	lib
@@ -29316,6 +29309,14 @@ mcabber	loudmouth	linked
 mcabber	nettle	lib
 mcabber	p11-kit	lib
 mcelog	aaa_glibc-solibs	linked
+md4qt	aaa_glibc-solibs	linked
+md4qt	aaa_libraries	linked
+md4qt	icu4c	lib
+md4qt	liburing	lib
+md4qt	openssl	lib
+md4qt	openssl-solibs	lib
+md4qt	pcre2	lib
+md4qt	qt6	linked
 mdadm	aaa_glibc-solibs	linked
 mdadm	aaa_libraries	linked
 mercurial	aaa_glibc-solibs	linked
@@ -36168,7 +36169,7 @@ seyon	util-linux	lib
 sg3_utils	aaa_glibc-solibs	linked
 shadow	aaa_glibc-solibs	linked
 shadow	aaa_libraries	linked
-shadow	btrfs-progs	hint:exec
+shadow	coreutils	hint:exec
 shadow	glibc	hint:exec
 shadow	pam	linked
 shared-mime-info	aaa_glibc-solibs	linked

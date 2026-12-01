@@ -2924,7 +2924,6 @@ diffstat	libc.so.6	glibc
 diffutils	libc.so.6	aaa_glibc-solibs
 diffutils	libc.so.6	glibc
 digikam	libavcodec.so.63	ffmpeg
-digikam	libavdevice.so.63	ffmpeg
 digikam	libavfilter.so.12	ffmpeg
 digikam	libavformat.so.63	ffmpeg
 digikam	libavutil.so.61	ffmpeg
@@ -2976,6 +2975,7 @@ digikam	libKF6SonnetCore.so.6	sonnet
 digikam	libKF6SonnetUi.so.6	sonnet
 digikam	libKF6TextTemplate.so.6	ktexttemplate
 digikam	libKF6ThreadWeaver.so.6	threadweaver
+digikam	libKF6Wallet.so.6	kwallet
 digikam	libKF6WidgetsAddons.so.6	kwidgetsaddons
 digikam	libKF6WindowSystem.so.6	kwindowsystem
 digikam	libKF6XmlGui.so.6	kxmlgui
@@ -3031,7 +3031,6 @@ digikam	libQt6Xml.so.6	qt6
 digikam	libSM.so.6	libSM
 digikam	libstdc++.so.6	aaa_libraries
 digikam	libstdc++.so.6	gcc-g++
-digikam	libswresample.so.7	ffmpeg
 digikam	libswscale.so.10	ffmpeg
 digikam	libtiff.so.6	aaa_libraries
 digikam	libtiff.so.6	libtiff
@@ -20754,6 +20753,7 @@ marknote	libKF6Mime.so.6	kmime
 marknote	libKF6WindowSystem.so.6	kwindowsystem
 marknote	libKirigamiAddonsStatefulApp.so.6	kirigami-addons
 marknote	libKirigamiApp.so.6	kirigami-addons
+marknote	libmd4qt.so.5.4.4	md4qt
 marknote	libm.so.6	aaa_glibc-solibs
 marknote	libm.so.6	glibc
 marknote	libOpenGL.so.0	libglvnd
@@ -20903,6 +20903,15 @@ mc	libslang.so.2	aaa_libraries
 mc	libslang.so.2	slang
 mc	libssh2.so.1	aaa_libraries
 mc	libssh2.so.1	libssh2
+md4qt	libc.so.6	aaa_glibc-solibs
+md4qt	libc.so.6	glibc
+md4qt	libgcc_s.so.1	aaa_libraries
+md4qt	libgcc_s.so.1	gcc
+md4qt	libm.so.6	aaa_glibc-solibs
+md4qt	libm.so.6	glibc
+md4qt	libQt6Core.so.6	qt6
+md4qt	libstdc++.so.6	aaa_libraries
+md4qt	libstdc++.so.6	gcc-g++
 mdadm	libc.so.6	aaa_glibc-solibs
 mdadm	libc.so.6	glibc
 mdadm	libudev.so.1	aaa_libraries
@@ -27211,8 +27220,6 @@ sg3_utils	libc.so.6	aaa_glibc-solibs
 sg3_utils	libc.so.6	glibc
 shadow	libacl.so.1	aaa_libraries
 shadow	libacl.so.1	acl
-shadow	libattr.so.1	aaa_libraries
-shadow	libattr.so.1	attr
 shadow	libcrypt.so.2	aaa_glibc-solibs
 shadow	libcrypt.so.2	glibc
 shadow	libc.so.6	aaa_glibc-solibs
