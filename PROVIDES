@@ -219,7 +219,7 @@ group_audit_log.so samba
 group_file.so sudo
 grouping.so pidgin
 gtkbuddynote.so pidgin
-guile-readline.so.0 guile
+guile-readline.so guile
 hald.so imagemagick
 hash.so samba
 hdr.so imagemagick
