@@ -20755,7 +20755,7 @@ marknote	libKF6Mime.so.6	kmime
 marknote	libKF6WindowSystem.so.6	kwindowsystem
 marknote	libKirigamiAddonsStatefulApp.so.6	kirigami-addons
 marknote	libKirigamiApp.so.6	kirigami-addons
-marknote	libmd4qt.so.5.4.4	md4qt
+marknote	libmd4qt.so.5.5	md4qt
 marknote	libm.so.6	aaa_glibc-solibs
 marknote	libm.so.6	glibc
 marknote	libOpenGL.so.0	libglvnd

@@ -2386,7 +2386,7 @@ libmbim-glib.so.4 libmbim
 libmcpprotocolclientplugin.so.0 ktextaddons
 libmcpprotocolserverplugin.so.0 ktextaddons
 libmcrypt.so.4 libmcrypt
-libmd4qt.so.5.4.4 md4qt
+libmd4qt.so.5.5 md4qt
 libmemusage.so aaa_glibc-solibs
 libmemusage.so glibc
 libmenu.so.5 aaa_libraries
