@@ -1430,6 +1430,7 @@ d/tree-sitter
 d/universal-ctags
 d/vala
 d/valgrind
+d/wasm-component-ld
 n/ModemManager
 n/NetworkManager
 n/bind

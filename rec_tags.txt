@@ -1430,6 +1430,7 @@ tree-sitter
 universal-ctags
 vala
 valgrind
+wasm-component-ld
 ModemManager
 NetworkManager
 bind

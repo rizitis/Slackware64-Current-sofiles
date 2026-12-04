@@ -35822,6 +35822,7 @@ rust	coreutils	hint:exec
 rust	cyrus-sasl	lib
 rust	e2fsprogs	lib
 rust	libgit2	linked
+rust	libsecret	hint:dlopen
 rust	llvm	hint:import
 rust	nghttp2	lib
 rust	nghttp3	lib
@@ -38371,6 +38372,8 @@ wacomtablet	solid	lib
 wacomtablet	util-linux	lib
 wacomtablet	wayland	lib
 wacomtablet	xcb-util-keysyms	lib
+wasm-component-ld	aaa_glibc-solibs	linked
+wasm-component-ld	aaa_libraries	linked
 wavpack	aaa_glibc-solibs	linked
 wayland-utils	aaa_glibc-solibs	linked
 wayland-utils	aaa_libraries	lib

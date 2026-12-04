@@ -2843,7 +2843,7 @@ libpoppler-cpp.so.3 poppler
 libpoppler-glib.so.8 poppler
 libpoppler-qt5.so.1 poppler
 libpoppler-qt6.so.3 poppler
-libpoppler.so.166 poppler
+libpoppler.so.167 poppler
 libpopt.so.0 aaa_libraries
 libpopt.so.0 popt
 libportal-gtk3.so.1 libportal
@@ -3248,7 +3248,7 @@ librt.so.1 glibc
 librttr_core.so.0.9.6 rttr
 libruby.so.4.0 ruby
 librunnermodelplugin.so krunner5
-librustc_driver-e722c83b72a96cf2.so rust
+librustc_driver-5efd5ef5b8067eef.so rust
 libRusticlOpenCL.so.1 mesa
 librva.so normalize
 libsamba3-util-private-samba.so samba
@@ -3420,10 +3420,10 @@ libssr-glinject.so ssr
 libss.so.2 e2fsprogs
 libstable-sort-private-samba.so samba
 libstartup-notification-1.so.0 startup-notification
-libstd-792ee9929a94c1ca.so rust
 libstdc++.so.5 aaa_libraries
 libstdc++.so.6 aaa_libraries
 libstdc++.so.6 gcc-g++
+libstd-fc96e93b29025ad1.so rust
 libstellarsolver6.so.2 stellarsolver
 libstereo.so xmms
 libstunnel.so stunnel
@@ -4100,6 +4100,7 @@ password_hash.so samba
 pathchk bash
 pattern.so imagemagick
 pcache.so.2 openldap
+pcardext.so hplip
 pcd.so imagemagick
 pcl.so imagemagick
 pcx.so imagemagick

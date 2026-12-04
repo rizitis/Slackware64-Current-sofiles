@@ -2083,7 +2083,7 @@ calligra	libOpenGL.so.0	libglvnd
 calligra	libphonon4qt6experimental.so.4	phonon
 calligra	libphonon4qt6.so.4	phonon
 calligra	libpoppler-qt6.so.3	poppler
-calligra	libpoppler.so.166	poppler
+calligra	libpoppler.so.167	poppler
 calligra	libqca-qt6.so.2	qca
 calligra	libQt6Core.so.6	qt6
 calligra	libQt6DBus.so.6	qt6
@@ -2217,7 +2217,7 @@ cantor	libm.so.6	aaa_glibc-solibs
 cantor	libm.so.6	glibc
 cantor	libOpenGL.so.0	libglvnd
 cantor	libpoppler-qt6.so.3	poppler
-cantor	libpoppler.so.166	poppler
+cantor	libpoppler.so.167	poppler
 cantor	libpython3.12.so.1.0	python3
 cantor	libqalculate.so.23	libqalculate
 cantor	libQt6Core.so.6	qt6
@@ -10969,7 +10969,7 @@ kfilemetadata5	libKF5I18n.so.5	ki18n5
 kfilemetadata5	libm.so.6	aaa_glibc-solibs
 kfilemetadata5	libm.so.6	glibc
 kfilemetadata5	libpoppler-qt5.so.1	poppler
-kfilemetadata5	libpoppler.so.166	poppler
+kfilemetadata5	libpoppler.so.167	poppler
 kfilemetadata5	libQt5Core.so.5	qt5
 kfilemetadata5	libQt5Gui.so.5	qt5
 kfilemetadata5	libQt5Xml.so.5	qt5
@@ -10994,7 +10994,7 @@ kfilemetadata	libm.so.6	aaa_glibc-solibs
 kfilemetadata	libm.so.6	glibc
 kfilemetadata	libOpenGL.so.0	libglvnd
 kfilemetadata	libpoppler-qt6.so.3	poppler
-kfilemetadata	libpoppler.so.166	poppler
+kfilemetadata	libpoppler.so.167	poppler
 kfilemetadata	libQMobipocket6.so.3	kdegraphics-mobipocket
 kfilemetadata	libQt6Core.so.6	qt6
 kfilemetadata	libQt6Gui.so.6	qt6
@@ -11911,7 +11911,7 @@ kile	libm.so.6	aaa_glibc-solibs
 kile	libm.so.6	glibc
 kile	libOpenGL.so.0	libglvnd
 kile	libpoppler-qt6.so.3	poppler
-kile	libpoppler.so.166	poppler
+kile	libpoppler.so.167	poppler
 kile	libQt6Core5Compat.so.6	qt6
 kile	libQt6Core.so.6	qt6
 kile	libQt6DBus.so.6	qt6
@@ -12662,7 +12662,7 @@ kitinerary	libKPim6PkPass.so.6	kpkpass
 kitinerary	libm.so.6	aaa_glibc-solibs
 kitinerary	libm.so.6	glibc
 kitinerary	libOpenGL.so.0	libglvnd
-kitinerary	libpoppler.so.166	poppler
+kitinerary	libpoppler.so.167	poppler
 kitinerary	libQt6Core.so.6	qt6
 kitinerary	libQt6Gui.so.6	qt6
 kitinerary	libQt6Network.so.6	qt6
@@ -15336,7 +15336,7 @@ krita	libopenjp2.so.7	openjpeg
 krita	libpng16.so.16	aaa_libraries
 krita	libpng16.so.16	libpng
 krita	libpoppler-qt6.so.3	poppler
-krita	libpoppler.so.166	poppler
+krita	libpoppler.so.167	poppler
 krita	libpython3.12.so.1.0	python3
 krita	libQt6Concurrent.so.6	qt6
 krita	libQt6Core5Compat.so.6	qt6
@@ -22631,7 +22631,7 @@ okular	libm.so.6	glibc
 okular	libOpenGL.so.0	libglvnd
 okular	libphonon4qt6.so.4	phonon
 okular	libpoppler-qt6.so.3	poppler
-okular	libpoppler.so.166	poppler
+okular	libpoppler.so.167	poppler
 okular	libQMobipocket6.so.3	kdegraphics-mobipocket
 okular	libQt6Core.so.6	qt6
 okular	libQt6DBus.so.6	qt6
@@ -29009,6 +29009,12 @@ wacomtablet	libXext.so.6	libXext
 wacomtablet	libXi.so.6	libXi
 wacomtablet	libxkbcommon.so.0	aaa_libraries
 wacomtablet	libxkbcommon.so.0	libxkbcommon
+wasm-component-ld	ld-linux-x86-64.so.2	aaa_glibc-solibs
+wasm-component-ld	ld-linux-x86-64.so.2	glibc
+wasm-component-ld	libc.so.6	aaa_glibc-solibs
+wasm-component-ld	libc.so.6	glibc
+wasm-component-ld	libgcc_s.so.1	aaa_libraries
+wasm-component-ld	libgcc_s.so.1	gcc
 wavpack	libc.so.6	aaa_glibc-solibs
 wavpack	libc.so.6	glibc
 wavpack	libm.so.6	aaa_glibc-solibs
