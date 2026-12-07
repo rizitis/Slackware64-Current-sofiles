@@ -116,9 +116,9 @@ libposix-eadb-private-samba.so
 libprinter-driver-private-samba.so
 libprinting-migrate-private-samba.so
 libprocess-model-private-samba.so
-libpyldb-util.cpython-312-x86-64-linux-gnu-private-samba.so
-libpytalloc-util.cpython-312-x86-64-linux-gnu.so.2
-libpython3.12.so.1.0
+libpyldb-util.cpython-314-x86-64-linux-gnu-private-samba.so
+libpytalloc-util.cpython-314-x86-64-linux-gnu.so.2
+libpython3.14.so.1.0
 libquic-private-samba.so
 libreadline.so.8
 libREG-FULL-private-samba.so
@@ -134,11 +134,11 @@ libsamba-debug-private-samba.so
 libsamba-errors.so.1
 libsamba-hostconfig.so.0
 libsamba-modules-private-samba.so
-libsamba-net-join.cpython-312-x86-64-linux-gnu-private-samba.so
+libsamba-net-join.cpython-314-x86-64-linux-gnu-private-samba.so
 libsamba-net-private-samba.so
 libsamba-passdb.so.0
 libsamba-policy.so.0
-libsamba-python.cpython-312-x86-64-linux-gnu-private-samba.so
+libsamba-python.cpython-314-x86-64-linux-gnu-private-samba.so
 libsamba-security-private-samba.so
 libsamba-security-trusts-private-samba.so
 libsamba-sockets-private-samba.so

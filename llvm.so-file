@@ -18,7 +18,7 @@ libMLIR.so.23.1
 libm.so.6
 libncursesw.so.6
 libpanelw.so.6
-libpython3.12.so.1.0
+libpython3.14.so.1.0
 libquadmath.so.0
 libstdc++.so.6
 libtinfo.so.6

@@ -1,7 +1,6 @@
 ld-linux-x86-64.so.2
 libbz2.so.1
 libcrypto.so.3
-libcrypt.so.2
 libc.so.6
 libexpat.so.1
 libffi.so.8
@@ -10,15 +9,14 @@ libgdbm.so.6
 liblzma.so.5
 libm.so.6
 libncursesw.so.6
-libnsl.so.3
 libpanelw.so.6
-libpython3.12.so.1.0
+libpython3.14.so.1.0
 libreadline.so.8
 libsqlite3.so.0
 libssl.so.3
 libtcl8.6.so
 libtinfo.so.6
-libtirpc.so.3
 libtk8.6.so
 libuuid.so.1
 libz.so.1
+libzstd.so.1

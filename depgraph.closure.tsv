@@ -34813,7 +34813,6 @@ python2	sqlite	linked
 python3	aaa_glibc-solibs	linked
 python3	aaa_libraries	linked
 python3	ca-certificates	hint:use
-python3	e2fsprogs	lib
 python3	gdbm	linked
 python3	icu4c	lib
 python3	openssl	linked

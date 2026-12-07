@@ -2218,7 +2218,7 @@ cantor	libm.so.6	glibc
 cantor	libOpenGL.so.0	libglvnd
 cantor	libpoppler-qt6.so.3	poppler
 cantor	libpoppler.so.167	poppler
-cantor	libpython3.12.so.1.0	python3
+cantor	libpython3.14.so.1.0	python3
 cantor	libqalculate.so.23	libqalculate
 cantor	libQt6Core.so.6	qt6
 cantor	libQt6DBus.so.6	qt6
@@ -3620,7 +3620,7 @@ epic5	libm.so.6	aaa_glibc-solibs
 epic5	libm.so.6	glibc
 epic5	libncursesw.so.6	aaa_libraries
 epic5	libncursesw.so.6	ncurses
-epic5	libpython3.12.so.1.0	python3
+epic5	libpython3.14.so.1.0	python3
 epic5	libresolv.so.2	aaa_glibc-solibs
 epic5	libresolv.so.2	glibc
 epic5	libruby.so.4.0	ruby
@@ -5033,7 +5033,7 @@ gdb	libm.so.6	aaa_glibc-solibs
 gdb	libm.so.6	glibc
 gdb	libncursesw.so.6	aaa_libraries
 gdb	libncursesw.so.6	ncurses
-gdb	libpython3.12.so.1.0	python3
+gdb	libpython3.14.so.1.0	python3
 gdb	libreadline.so.8	aaa_libraries
 gdb	libreadline.so.8	readline
 gdb	libstdc++.so.6	aaa_libraries
@@ -5510,7 +5510,7 @@ glade	libm.so.6	aaa_glibc-solibs
 glade	libm.so.6	glibc
 glade	libpango-1.0.so.0	pango
 glade	libpangocairo-1.0.so.0	pango
-glade	libpython3.12.so.1.0	python3
+glade	libpython3.14.so.1.0	python3
 glade	libxml2.so.16	libxml2
 glaxnimate	libarchive.so.13	libarchive
 glaxnimate	libavcodec.so.63	ffmpeg
@@ -5539,7 +5539,7 @@ glaxnimate	libm.so.6	aaa_glibc-solibs
 glaxnimate	libm.so.6	glibc
 glaxnimate	libOpenGL.so.0	libglvnd
 glaxnimate	libpotrace.so.0	potrace
-glaxnimate	libpython3.12.so.1.0	python3
+glaxnimate	libpython3.14.so.1.0	python3
 glaxnimate	libQt6Concurrent.so.6	qt6
 glaxnimate	libQt6Core.so.6	qt6
 glaxnimate	libQt6DBus.so.6	qt6
@@ -7027,7 +7027,7 @@ hexchat	libgtk-x11-2.0.so.0	gtk+2
 hexchat	liblua.so.5	lua
 hexchat	libpango-1.0.so.0	pango
 hexchat	libpci.so.3	pciutils
-hexchat	libpython3.12.so.1.0	python3
+hexchat	libpython3.14.so.1.0	python3
 hexchat	libssl.so.3	openssl
 hexchat	libssl.so.3	openssl-solibs
 hexchat	libX11.so.6	libX11
@@ -7447,6 +7447,8 @@ imagemagick	libXt.so.6	libXt
 imagemagick	libzip.so.5	libzip
 imagemagick	libz.so.1	aaa_libraries
 imagemagick	libz.so.1	zlib
+imagemagick	libzstd.so.1	aaa_libraries
+imagemagick	libzstd.so.1	zstd
 imake	libc.so.6	aaa_glibc-solibs
 imake	libc.so.6	glibc
 Imath	libboost_atomic.so.1.92.0	boost
@@ -7455,7 +7457,7 @@ Imath	libboost_container.so.1.92.0	boost
 Imath	libboost_date_time.so.1.92.0	boost
 Imath	libboost_graph.so.1.92.0	boost
 Imath	libboost_math_tr1.so.1.92.0	boost
-Imath	libboost_python312.so.1.92.0	boost
+Imath	libboost_python314.so.1.92.0	boost
 Imath	libboost_random.so.1.92.0	boost
 Imath	libboost_serialization.so.1.92.0	boost
 Imath	libboost_thread.so.1.92.0	boost
@@ -10526,7 +10528,7 @@ kdev-python	libKF6XmlGui.so.6	kxmlgui
 kdev-python	libm.so.6	aaa_glibc-solibs
 kdev-python	libm.so.6	glibc
 kdev-python	libOpenGL.so.0	libglvnd
-kdev-python	libpython3.12.so.1.0	python3
+kdev-python	libpython3.14.so.1.0	python3
 kdev-python	libQt6Core5Compat.so.6	qt6
 kdev-python	libQt6Core.so.6	qt6
 kdev-python	libQt6DBus.so.6	qt6
@@ -11789,7 +11791,7 @@ kig	libboost_container.so.1.92.0	boost
 kig	libboost_date_time.so.1.92.0	boost
 kig	libboost_graph.so.1.92.0	boost
 kig	libboost_math_tr1.so.1.92.0	boost
-kig	libboost_python312.so.1.92.0	boost
+kig	libboost_python314.so.1.92.0	boost
 kig	libboost_random.so.1.92.0	boost
 kig	libboost_serialization.so.1.92.0	boost
 kig	libboost_thread.so.1.92.0	boost
@@ -11819,7 +11821,7 @@ kig	libKF6XmlGui.so.6	kxmlgui
 kig	libm.so.6	aaa_glibc-solibs
 kig	libm.so.6	glibc
 kig	libOpenGL.so.0	libglvnd
-kig	libpython3.12.so.1.0	python3
+kig	libpython3.14.so.1.0	python3
 kig	libQt6Core.so.6	qt6
 kig	libQt6DBus.so.6	qt6
 kig	libQt6Gui.so.6	qt6
@@ -13607,7 +13609,7 @@ kmymoney	libKPim6AkonadiCore.so.6	akonadi
 kmymoney	libKPim6IdentityManagementCore.so.6	kidentitymanagement
 kmymoney	libm.so.6	aaa_glibc-solibs
 kmymoney	libm.so.6	glibc
-kmymoney	libpython3.12.so.1.0	python3
+kmymoney	libpython3.14.so.1.0	python3
 kmymoney	libQt6Core.so.6	qt6
 kmymoney	libQt6DBus.so.6	qt6
 kmymoney	libQt6Gui.so.6	qt6
@@ -14442,7 +14444,7 @@ kopeninghours	libboost_container.so.1.92.0	boost
 kopeninghours	libboost_date_time.so.1.92.0	boost
 kopeninghours	libboost_graph.so.1.92.0	boost
 kopeninghours	libboost_math_tr1.so.1.92.0	boost
-kopeninghours	libboost_python312.so.1.92.0	boost
+kopeninghours	libboost_python314.so.1.92.0	boost
 kopeninghours	libboost_random.so.1.92.0	boost
 kopeninghours	libboost_serialization.so.1.92.0	boost
 kopeninghours	libboost_thread.so.1.92.0	boost
@@ -14454,7 +14456,7 @@ kopeninghours	libKF6Holidays.so.6	kholidays
 kopeninghours	libKF6I18n.so.6	ki18n
 kopeninghours	libm.so.6	aaa_glibc-solibs
 kopeninghours	libm.so.6	glibc
-kopeninghours	libpython3.12.so.1.0	python3
+kopeninghours	libpython3.14.so.1.0	python3
 kopeninghours	libQt6Core.so.6	qt6
 kopeninghours	libQt6Network.so.6	qt6
 kopeninghours	libQt6Qml.so.6	qt6
@@ -15337,7 +15339,7 @@ krita	libpng16.so.16	aaa_libraries
 krita	libpng16.so.16	libpng
 krita	libpoppler-qt6.so.3	poppler
 krita	libpoppler.so.167	poppler
-krita	libpython3.12.so.1.0	python3
+krita	libpython3.14.so.1.0	python3
 krita	libQt6Concurrent.so.6	qt6
 krita	libQt6Core5Compat.so.6	qt6
 krita	libQt6Core.so.6	qt6
@@ -17822,7 +17824,7 @@ libcec	libm.so.6	aaa_glibc-solibs
 libcec	libm.so.6	glibc
 libcec	libncursesw.so.6	aaa_libraries
 libcec	libncursesw.so.6	ncurses
-libcec	libpython3.12.so.1.0	python3
+libcec	libpython3.14.so.1.0	python3
 libcec	libstdc++.so.6	aaa_libraries
 libcec	libstdc++.so.6	gcc-g++
 libcec	libtinfo.so.6	aaa_libraries
@@ -19119,7 +19121,7 @@ libplist	libgcc_s.so.1	aaa_libraries
 libplist	libgcc_s.so.1	gcc
 libplist	libm.so.6	aaa_glibc-solibs
 libplist	libm.so.6	glibc
-libplist	libpython3.12.so.1.0	python3
+libplist	libpython3.14.so.1.0	python3
 libplist	libstdc++.so.6	aaa_libraries
 libplist	libstdc++.so.6	gcc-g++
 libpng	libc.so.6	aaa_glibc-solibs
@@ -20149,7 +20151,7 @@ llvm	libncursesw.so.6	aaa_libraries
 llvm	libncursesw.so.6	ncurses
 llvm	libpanelw.so.6	aaa_libraries
 llvm	libpanelw.so.6	ncurses
-llvm	libpython3.12.so.1.0	python3
+llvm	libpython3.14.so.1.0	python3
 llvm	libquadmath.so.0	gcc
 llvm	libstdc++.so.6	aaa_libraries
 llvm	libstdc++.so.6	gcc-g++
@@ -22296,7 +22298,7 @@ newt	libm.so.6	aaa_glibc-solibs
 newt	libm.so.6	glibc
 newt	libpopt.so.0	aaa_libraries
 newt	libpopt.so.0	popt
-newt	libpython3.12.so.1.0	python3
+newt	libpython3.14.so.1.0	python3
 newt	libslang.so.2	aaa_libraries
 newt	libslang.so.2	slang
 nfacct	libc.so.6	aaa_glibc-solibs
@@ -25509,7 +25511,7 @@ PyQt5	libgcc_s.so.1	gcc
 PyQt5	libGL.so.1	libglvnd
 PyQt5	libm.so.6	aaa_glibc-solibs
 PyQt5	libm.so.6	glibc
-PyQt5	libpython3.12.so.1.0	python3
+PyQt5	libpython3.14.so.1.0	python3
 PyQt5	libQt5Bluetooth.so.5	qt5
 PyQt5	libQt5Core.so.5	qt5
 PyQt5	libQt5DBus.so.5	qt5
@@ -25560,7 +25562,7 @@ PyQt6	libGLX.so.0	libglvnd
 PyQt6	libm.so.6	aaa_glibc-solibs
 PyQt6	libm.so.6	glibc
 PyQt6	libOpenGL.so.0	libglvnd
-PyQt6	libpython3.12.so.1.0	python3
+PyQt6	libpython3.14.so.1.0	python3
 PyQt6	libQt6Bluetooth.so.6	qt6
 PyQt6	libQt6Concurrent.so.6	qt6
 PyQt6	libQt6Core.so.6	qt6
@@ -25646,8 +25648,6 @@ python3	libbz2.so.1	aaa_libraries
 python3	libbz2.so.1	bzip2
 python3	libcrypto.so.3	openssl
 python3	libcrypto.so.3	openssl-solibs
-python3	libcrypt.so.2	aaa_glibc-solibs
-python3	libcrypt.so.2	glibc
 python3	libc.so.6	aaa_glibc-solibs
 python3	libc.so.6	glibc
 python3	libexpat.so.1	aaa_libraries
@@ -25663,8 +25663,6 @@ python3	libm.so.6	aaa_glibc-solibs
 python3	libm.so.6	glibc
 python3	libncursesw.so.6	aaa_libraries
 python3	libncursesw.so.6	ncurses
-python3	libnsl.so.3	aaa_libraries
-python3	libnsl.so.3	libnsl
 python3	libpanelw.so.6	aaa_libraries
 python3	libpanelw.so.6	ncurses
 python3	libreadline.so.8	aaa_libraries
@@ -25674,11 +25672,11 @@ python3	libssl.so.3	openssl
 python3	libssl.so.3	openssl-solibs
 python3	libtinfo.so.6	aaa_libraries
 python3	libtinfo.so.6	ncurses
-python3	libtirpc.so.3	aaa_libraries
-python3	libtirpc.so.3	libtirpc
 python3	libuuid.so.1	util-linux
 python3	libz.so.1	aaa_libraries
 python3	libz.so.1	zlib
+python3	libzstd.so.1	aaa_libraries
+python3	libzstd.so.1	zstd
 python-cffi	ld-linux-x86-64.so.2	aaa_glibc-solibs
 python-cffi	ld-linux-x86-64.so.2	glibc
 python-cffi	libc.so.6	aaa_glibc-solibs
@@ -26882,8 +26880,8 @@ samba	libpanelw.so.6	aaa_libraries
 samba	libpanelw.so.6	ncurses
 samba	libpopt.so.0	aaa_libraries
 samba	libpopt.so.0	popt
-samba	libpytalloc-util.cpython-312-x86-64-linux-gnu.so.2	talloc
-samba	libpython3.12.so.1.0	python3
+samba	libpytalloc-util.cpython-314-x86-64-linux-gnu.so.2	talloc
+samba	libpython3.14.so.1.0	python3
 samba	libreadline.so.8	aaa_libraries
 samba	libreadline.so.8	readline
 samba	libtalloc.so.2	talloc
@@ -28201,7 +28199,7 @@ talloc	libc.so.6	aaa_glibc-solibs
 talloc	libc.so.6	glibc
 talloc	libm.so.6	aaa_glibc-solibs
 talloc	libm.so.6	glibc
-talloc	libpython3.12.so.1.0	python3
+talloc	libpython3.14.so.1.0	python3
 tar	libacl.so.1	aaa_libraries
 tar	libacl.so.1	acl
 tar	libc.so.6	aaa_glibc-solibs

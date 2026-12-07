@@ -51,3 +51,4 @@ libxml2.so.16
 libXt.so.6
 libzip.so.5
 libz.so.1
+libzstd.so.1

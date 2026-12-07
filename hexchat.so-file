@@ -14,6 +14,6 @@ liblua.so.5
 libpango-1.0.so.0
 libpci.so.3
 libperl.so
-libpython3.12.so.1.0
+libpython3.14.so.1.0
 libssl.so.3
 libX11.so.6
