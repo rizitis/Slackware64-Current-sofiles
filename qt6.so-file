@@ -146,8 +146,8 @@ libpangocairo-1.0.so.0
 libpcre2-16.so.0
 libpcsclite.so.1
 libpng16.so.16
-libprotobuf.so.36
-libprotoc.so.36
+libprotobuf.so.37
+libprotoc.so.37
 libproxy.so.1
 libpulse.so.0
 libQt63DAnimation.so.6
@@ -322,8 +322,8 @@ libswscale.so.10
 libtiff.so.6
 libudev.so.1
 liburing.so.2
-libutf8_range.so.36.2.0
-libutf8_validity.so.36.2.0
+libutf8_range.so.37.0.0
+libutf8_validity.so.37.0.0
 libva-drm.so.2
 libva.so.2
 libwayland-client.so.0

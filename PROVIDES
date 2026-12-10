@@ -1124,7 +1124,7 @@ libfyaml.so.0 libfyaml
 libgail.so gtk+2
 libgailutil-3.so.0 gtk+3
 libgailutil.so.18 gtk+2
-libgallium-26.3.1.so mesa
+libgallium-26.3.2.so mesa
 libgarcon-1.so.0 garcon
 libgarcon-gtk3-1.so.0 garcon
 libgbm.so.1 mesa
@@ -2870,13 +2870,13 @@ libprldap60.so seamonkey
 libproc2.so.1 procps-ng
 libprocesscore.so.11 libksysguard
 libprocess-model-private-samba.so samba
-libprotobuf-lite.so.36 protobuf
-libprotobuf.so.36 protobuf
+libprotobuf-lite.so.37 protobuf
+libprotobuf.so.37 protobuf
 libprotocol-cli.so pulseaudio
 libprotocol-http.so pulseaudio
 libprotocol-native.so pulseaudio
 libprotocol-simple.so pulseaudio
-libprotoc.so.36 protobuf
+libprotoc.so.37 protobuf
 libproxy-bitmap-filter-plugin.so freerdp
 libproxy-demo-plugin.so freerdp
 libproxy-dyn-channel-dump-plugin.so freerdp
@@ -3576,8 +3576,8 @@ libusbredirhost.so.1 usbredir
 libusbredirparser.so.1 usbredir
 libutempter.so.0 utempter
 libutf8proc.so.3 utf8proc
-libutf8_range.so.36.2.0 protobuf
-libutf8_validity.so.36.2.0 protobuf
+libutf8_range.so.37.0.0 protobuf
+libutf8_validity.so.37.0.0 protobuf
 libutil-crypt-private-samba.so samba
 libutil-reg-private-samba.so samba
 libutil-setid-private-samba.so samba
