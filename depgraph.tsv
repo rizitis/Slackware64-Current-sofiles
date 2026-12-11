@@ -9233,6 +9233,7 @@ kconfig	libGLX.so.0	libglvnd
 kconfig	libm.so.6	aaa_glibc-solibs
 kconfig	libm.so.6	glibc
 kconfig	libOpenGL.so.0	libglvnd
+kconfig	libQt6Concurrent.so.6	qt6
 kconfig	libQt6Core.so.6	qt6
 kconfig	libQt6DBus.so.6	qt6
 kconfig	libQt6Gui.so.6	qt6
