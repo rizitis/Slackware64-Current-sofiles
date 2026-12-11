@@ -512,6 +512,7 @@ digikam
 dolphin
 dolphin-plugins
 dragon
+dragon-media-backend
 elisa
 eventviews
 extra-cmake-modules
@@ -573,7 +574,6 @@ kcachegrind
 kcalc
 kcalendarcore
 kcalendarcore5
-kcalutils
 kcharselect
 kcmutils
 kcmutils5
@@ -696,6 +696,7 @@ kirigami-app-components
 kirigami-gallery
 kirigami5
 kiriki
+kissfft
 kitemmodels
 kitemmodels5
 kitemviews

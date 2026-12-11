@@ -7,7 +7,7 @@ libKF6CoreAddons.so.6
 libKF6I18n.so.6
 libKF6KIOCore.so.6
 libKF6WidgetsAddons.so.6
-libKPim6LdapCore.so.6
+libKPim6LdapCore.so.6.9
 liblber.so.2
 libldap.so.2
 libm.so.6

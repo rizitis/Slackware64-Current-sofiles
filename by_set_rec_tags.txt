@@ -512,6 +512,7 @@ kde/digikam
 kde/dolphin
 kde/dolphin-plugins
 kde/dragon
+kde/dragon-media-backend
 kde/elisa
 kde/eventviews
 kde/extra-cmake-modules
@@ -573,7 +574,6 @@ kde/kcachegrind
 kde/kcalc
 kde/kcalendarcore
 kde/kcalendarcore5
-kde/kcalutils
 kde/kcharselect
 kde/kcmutils
 kde/kcmutils5
@@ -696,6 +696,7 @@ kde/kirigami-app-components
 kde/kirigami-gallery
 kde/kirigami5
 kde/kiriki
+kde/kissfft
 kde/kitemmodels
 kde/kitemmodels5
 kde/kitemviews

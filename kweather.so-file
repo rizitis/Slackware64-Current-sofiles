@@ -9,6 +9,7 @@ libKF6I18nQml.so.6
 libKF6I18n.so.6
 libKF6Notifications.so.6
 libKF6Runner.so.6
+libKirigamiApp.so.6
 libKirigamiPlatform.so.6
 libKWeatherCore.so.6
 libm.so.6

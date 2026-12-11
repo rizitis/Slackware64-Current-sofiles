@@ -35,8 +35,8 @@ libKF6TextWidgets.so.6
 libKF6WidgetsAddons.so.6
 libKF6WindowSystem.so.6
 libKF6XmlGui.so.6
-libkonsoleapp.so.26.08.3
-libkonsoleprivate.so.26.08.3
+libkonsoleapp.so.26.12.0
+libkonsoleprivate.so.26.12.0
 libm.so.6
 libOpenGL.so.0
 libQt6Core.so.6

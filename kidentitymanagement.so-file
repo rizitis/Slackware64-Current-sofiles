@@ -20,9 +20,9 @@ libKF6SyntaxHighlighting.so.6
 libKF6TextCustomEditor.so.1
 libKF6WidgetsAddons.so.6
 libKF6XmlGui.so.6
-libKPim6IdentityManagementCore.so.6
-libKPim6IdentityManagementQuick.so.6
-libKPim6TextEdit.so.6
+libKPim6IdentityManagementCore.so.6.9
+libKPim6IdentityManagementQuick.so.6.9
+libKPim6TextEdit.so.6.9
 libm.so.6
 libOpenGL.so.0
 libQt6Core.so.6

@@ -49,8 +49,8 @@ libkmm_webconnect.so.5
 libkmm_widgets.so.5
 libkmm_wizard.so.5
 libkmm_yesno.so.5
-libKPim6AkonadiCore.so.6
-libKPim6IdentityManagementCore.so.6
+libKPim6AkonadiCore.so.6.9
+libKPim6IdentityManagementCore.so.6.9
 libm.so.6
 libonlinetask_interfaces.so.5
 libpython3.14.so.1.0

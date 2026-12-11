@@ -33,10 +33,8 @@ libKF6Parts.so.6
 libKF6Plotting.so.6
 libKF6Service.so.6
 libKF6Solid.so.6
-libKF6SonnetUi.so.6
 libKF6StatusNotifierItem.so.6
 libKF6Syndication.so.6
-libKF6TextWidgets.so.6
 libKF6WidgetsAddons.so.6
 libKF6WindowSystem.so.6
 libKF6XmlGui.so.6

@@ -1,6 +1,8 @@
 libc.so.6
 libgcc_s.so.1
 libGLX.so.0
+libKF6CoreAddons.so.6
+libKF6I18n.so.6
 libKF6ItemModels.so.6
 libKirigamiPlatform.so.6
 libKirigami.so.6

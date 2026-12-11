@@ -17,6 +17,7 @@ libKF6NetworkManagerQt.so.6
 libKF6Notifications.so.6
 libKF6PrisonScanner.so.6
 libKF6Prison.so.6
+libKF6Purpose.so.6
 libKF6Service.so.6
 libm.so.6
 libnm.so.0

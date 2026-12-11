@@ -22,8 +22,8 @@ libKF6WindowSystem.so.6
 libKHealthCertificate.so.1
 libKOSMIndoorMap.so.1
 libKOSM.so.1
-libKPim6Itinerary.so.6
-libKPim6PkPass.so.6
+libKPim6Itinerary.so.6.9
+libKPim6PkPass.so.6.9
 libKPublicTransportOnboard.so.1
 libKPublicTransport.so.1
 libm.so.6
