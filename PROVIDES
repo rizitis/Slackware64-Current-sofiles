@@ -1117,7 +1117,6 @@ libfsvideoanyrate.so farstream
 libfuse3.so.3 fuse3
 libfuse.so.2 aaa_libraries
 libfuse.so.2 fuse
-libfuturesql5.so.0 futuresql
 libfuturesql6.so.0 futuresql
 libfuzzy-3.2.0.so htdig
 libfwupdengine.so fwupd

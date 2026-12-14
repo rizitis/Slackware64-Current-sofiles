@@ -6741,7 +6741,6 @@ futuresql	liburing	lib
 futuresql	openssl	lib
 futuresql	openssl-solibs	lib
 futuresql	pcre2	lib
-futuresql	qt5	linked
 futuresql	qt6	linked
 fvwm	aaa_glibc-solibs	linked
 fvwm	aaa_libraries	linked
@@ -27859,6 +27858,7 @@ libsoup	sqlite	linked
 libsoup	util-linux	lib
 libsoup3	aaa_glibc-solibs	linked
 libsoup3	aaa_libraries	linked
+libsoup3	brotli	linked
 libsoup3	glib2	linked
 libsoup3	icu4c	lib
 libsoup3	nghttp2	linked

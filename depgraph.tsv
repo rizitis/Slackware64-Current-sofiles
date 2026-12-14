@@ -4628,8 +4628,6 @@ futuresql	libgcc_s.so.1	aaa_libraries
 futuresql	libgcc_s.so.1	gcc
 futuresql	libm.so.6	aaa_glibc-solibs
 futuresql	libm.so.6	glibc
-futuresql	libQt5Core.so.5	qt5
-futuresql	libQt5Sql.so.5	qt5
 futuresql	libQt6Core.so.6	qt6
 futuresql	libQt6Sql.so.6	qt6
 futuresql	libstdc++.so.6	aaa_libraries
@@ -19356,6 +19354,7 @@ libsodium	ld-linux-x86-64.so.2	aaa_glibc-solibs
 libsodium	ld-linux-x86-64.so.2	glibc
 libsodium	libc.so.6	aaa_glibc-solibs
 libsodium	libc.so.6	glibc
+libsoup3	libbrotlidec.so.1	brotli
 libsoup3	libc.so.6	aaa_glibc-solibs
 libsoup3	libc.so.6	glibc
 libsoup3	libgio-2.0.so.0	glib2
