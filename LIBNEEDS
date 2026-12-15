@@ -11859,6 +11859,7 @@ libgssrpc.so.4	libgssapi_krb5.so.2
 libgssrpc.so.4	libk5crypto.so.3
 libgssrpc.so.4	libkeyutils.so.1
 libgssrpc.so.4	libkrb5.so.3
+libgssrpc.so.4	libkrb5support.so.0
 libgssrpc.so.4	libresolv.so.2
 libgstaasink.so	libaa.so.1
 libgstaasink.so	libc.so.6
