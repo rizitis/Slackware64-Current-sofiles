@@ -19826,8 +19826,6 @@ libXext	libc.so.6	aaa_glibc-solibs
 libXext	libc.so.6	glibc
 libXext	libX11.so.6	libX11
 libxfce4ui	libatk-1.0.so.0	at-spi2-core
-libxfce4ui	libcairo-gobject.so.2	cairo
-libxfce4ui	libcairo.so.2	cairo
 libxfce4ui	libc.so.6	aaa_glibc-solibs
 libxfce4ui	libc.so.6	glibc
 libxfce4ui	libepoxy.so.0	libepoxy
@@ -19837,24 +19835,17 @@ libxfce4ui	libgio-2.0.so.0	glib2
 libxfce4ui	libgladeui-2.so.13	glade
 libxfce4ui	libglib-2.0.so.0	aaa_libraries
 libxfce4ui	libglib-2.0.so.0	glib2
-libxfce4ui	libgmodule-2.0.so.0	aaa_libraries
-libxfce4ui	libgmodule-2.0.so.0	glib2
 libxfce4ui	libgobject-2.0.so.0	aaa_libraries
 libxfce4ui	libgobject-2.0.so.0	glib2
 libxfce4ui	libgtk-3.so.0	gtk+3
 libxfce4ui	libgtop-2.0.so.11	libgtop
 libxfce4ui	libgudev-1.0.so.0	libgudev
-libxfce4ui	libharfbuzz.so.0	harfbuzz
 libxfce4ui	libICE.so.6	libICE
-libxfce4ui	libpango-1.0.so.0	pango
-libxfce4ui	libpangocairo-1.0.so.0	pango
 libxfce4ui	libSM.so.6	libSM
 libxfce4ui	libstartup-notification-1.so.0	startup-notification
 libxfce4ui	libX11.so.6	libX11
 libxfce4ui	libxfce4util.so.7	libxfce4util
 libxfce4ui	libxfconf-0.so.3	xfconf
-libxfce4ui	libz.so.1	aaa_libraries
-libxfce4ui	libz.so.1	zlib
 libxfce4util	libc.so.6	aaa_glibc-solibs
 libxfce4util	libc.so.6	glibc
 libxfce4util	libgio-2.0.so.0	glib2
@@ -30534,8 +30525,6 @@ xorg-server	libXfont2.so.2	libXfont2
 xorg-server	libxshmfence.so.1	libxshmfence
 xorg-server-xephyr	libc.so.6	aaa_glibc-solibs
 xorg-server-xephyr	libc.so.6	glibc
-xorg-server-xephyr	libdbus-1.so.3	dbus
-xorg-server-xephyr	libdrm.so.2	libdrm
 xorg-server-xephyr	libepoxy.so.0	libepoxy
 xorg-server-xephyr	libGL.so.1	libglvnd
 xorg-server-xephyr	libm.so.6	aaa_glibc-solibs
@@ -30546,8 +30535,6 @@ xorg-server-xephyr	libudev.so.1	aaa_libraries
 xorg-server-xephyr	libudev.so.1	eudev
 xorg-server-xephyr	libunwind.so.8	aaa_libraries
 xorg-server-xephyr	libunwind.so.8	libunwind
-xorg-server-xephyr	libX11.so.6	libX11
-xorg-server-xephyr	libX11-xcb.so.1	libX11
 xorg-server-xephyr	libXau.so.6	libXau
 xorg-server-xephyr	libxcb-glx.so.0	libxcb
 xorg-server-xephyr	libxcb-icccm.so.4	xcb-util-wm
@@ -30560,7 +30547,6 @@ xorg-server-xephyr	libxcb-shape.so.0	libxcb
 xorg-server-xephyr	libxcb-shm.so.0	libxcb
 xorg-server-xephyr	libxcb.so.1	libxcb
 xorg-server-xephyr	libxcb-util.so.1	xcb-util
-xorg-server-xephyr	libxcb-xf86dri.so.0	libxcb
 xorg-server-xephyr	libxcb-xkb.so.1	libxcb
 xorg-server-xephyr	libxcb-xv.so.0	libxcb
 xorg-server-xephyr	libXdmcp.so.6	libXdmcp
@@ -30568,7 +30554,6 @@ xorg-server-xephyr	libXfont2.so.2	libXfont2
 xorg-server-xephyr	libxshmfence.so.1	libxshmfence
 xorg-server-xnest	libc.so.6	aaa_glibc-solibs
 xorg-server-xnest	libc.so.6	glibc
-xorg-server-xnest	libGL.so.1	libglvnd
 xorg-server-xnest	libm.so.6	aaa_glibc-solibs
 xorg-server-xnest	libm.so.6	glibc
 xorg-server-xnest	libnettle.so.8	nettle
@@ -30580,7 +30565,6 @@ xorg-server-xnest	libXau.so.6	libXau
 xorg-server-xnest	libXdmcp.so.6	libXdmcp
 xorg-server-xnest	libXext.so.6	libXext
 xorg-server-xnest	libXfont2.so.2	libXfont2
-xorg-server-xnest	libxshmfence.so.1	libxshmfence
 xorg-server-xvfb	libc.so.6	aaa_glibc-solibs
 xorg-server-xvfb	libc.so.6	glibc
 xorg-server-xvfb	libGL.so.1	libglvnd
@@ -30593,7 +30577,6 @@ xorg-server-xvfb	libunwind.so.8	libunwind
 xorg-server-xvfb	libXau.so.6	libXau
 xorg-server-xvfb	libXdmcp.so.6	libXdmcp
 xorg-server-xvfb	libXfont2.so.2	libXfont2
-xorg-server-xvfb	libxshmfence.so.1	libxshmfence
 xorg-server-xwayland	libc.so.6	aaa_glibc-solibs
 xorg-server-xwayland	libc.so.6	glibc
 xorg-server-xwayland	libdecor-0.so.0	libdecor
@@ -30607,8 +30590,6 @@ xorg-server-xwayland	libm.so.6	glibc
 xorg-server-xwayland	libnettle.so.8	nettle
 xorg-server-xwayland	liboeffis.so.1	libei
 xorg-server-xwayland	libpixman-1.so.0	pixman
-xorg-server-xwayland	libtirpc.so.3	aaa_libraries
-xorg-server-xwayland	libtirpc.so.3	libtirpc
 xorg-server-xwayland	libwayland-client.so.0	wayland
 xorg-server-xwayland	libXau.so.6	libXau
 xorg-server-xwayland	libxcvt.so.0	libxcvt

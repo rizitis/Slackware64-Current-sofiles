@@ -1,5 +1,4 @@
 libc.so.6
-libGL.so.1
 libm.so.6
 libnettle.so.8
 libpixman-1.so.0
@@ -9,4 +8,3 @@ libXau.so.6
 libXdmcp.so.6
 libXext.so.6
 libXfont2.so.2
-libxshmfence.so.1

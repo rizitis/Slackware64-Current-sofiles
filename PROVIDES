@@ -261,7 +261,6 @@ input_debug.so libvisual-plugins
 input_jack.so libvisual-plugins
 input_mplayer.so libvisual-plugins
 input_pulseaudio.so libvisual-plugins
-inputtest_drv.so xorg-server
 instancetype.so samba
 intdiv.so gawk
 intel_drv.so xf86-video-intel
@@ -950,7 +949,7 @@ libdm.so.0 aaa_libraries
 libdm.so.0 dmapi
 libdmtx.so.0 libdmtx
 libdmx.so.1 libdmx
-libdns-9.20.31.so bind
+libdns-9.20.32.so bind
 libdns_sd.so.1 avahi
 libdnsserver-common-private-samba.so samba
 libdoclet.so vala
@@ -1031,7 +1030,6 @@ libevent_openssl-2.1.so.7 libevent
 libevent_pthreads-2.1.so.7 libevent
 libevents-private-samba.so samba
 libev.so.4 libev
-libexa.so xorg-server
 libexif.so.12 libexif
 libexiv2.so.28 exiv2
 libexo-2.so.0 exo
@@ -1046,7 +1044,6 @@ libfade.so compiz
 libfakekey.so.0 libfakekey
 libFalkonPrivate.so.3 falkon
 libfarstream-0.2.so.5 farstream
-libfbdevhw.so xorg-server
 libFcitx5Config.so.6 fcitx5
 libFcitx5Core.so.7 fcitx5
 libFcitx5GClient.so.2 fcitx5-gtk
@@ -1200,7 +1197,6 @@ libgkcodecs.so mozilla-thunderbird
 libglade-2.0.so.0 libglade
 libglade-handy-1.so libhandy
 libgladeui-2.so.13 glade
-libglamoregl.so xorg-server
 libglapi.so.0 mesa
 libGLdispatch.so.0 libglvnd
 libGLESv1_CM.so.1 libglvnd
@@ -1221,7 +1217,6 @@ libGLU.so.1 glu
 libglut.so.3 freeglut
 libGLX_mesa.so.0 mesa
 libGLX.so.0 libglvnd
-libglx.so xorg-server
 libgmime-3.0.so.0 gmime
 libgmock_main.so.1.18.0 googletest
 libgmock.so.1.18.0 googletest
@@ -1692,7 +1687,6 @@ libinotifytools.so.0 inotify-tools
 libinproctrace.so gdb
 libinput_drv.so xf86-input-libinput
 libinput.so.10 libinput
-libint10.so xorg-server
 libIntelXvMC.so.1 xf86-video-intel
 libinterfaces-private-samba.so samba
 libintl_m2.so.0 gettext
@@ -1706,9 +1700,9 @@ libipq.so.0 iptables
 libipset.so.13 ipset
 libirc.so pidgin
 libir.so xmms
-libisc-9.20.31.so bind
-libisccc-9.20.31.so bind
-libisccfg-9.20.31.so bind
+libisc-9.20.32.so bind
+libisccc-9.20.32.so bind
+libisccfg-9.20.32.so bind
 libisl.so.23 aaa_libraries
 libisl.so.23 isl
 libiso9660.so.13 libcdio
@@ -2543,7 +2537,7 @@ libnova-0.15.so.0 libnova
 libnovell.so pidgin
 libnpa-tstream-private-samba.so samba
 libnpth.so.0 npth
-libns-9.20.31.so bind
+libns-9.20.32.so bind
 libnsl.so.1 aaa_glibc-solibs
 libnsl.so.1 glibc
 libnsl.so.2 aaa_libraries
@@ -3314,8 +3308,6 @@ libsfdo-icon.so.0 libsfdo
 libsframe.so.3 binutils
 libsgutils2-1.49.so.2 sg3_utils
 libshaderc_shared.so.1 vulkan-sdk
-libshadowfb.so xorg-server
-libshadow.so xorg-server
 libshares-private-samba.so samba
 libsharpyuv.so.0 libwebp
 libshm-transmitter.so farstream
@@ -3609,7 +3601,6 @@ libvdpau_trace.so.1 libvdpau
 libverto.so.0 krb5
 libvgagl.so.1 aaa_libraries
 libvgagl.so.1 svgalib
-libvgahw.so xorg-server
 libvga.so.1 aaa_libraries
 libvga.so.1 svgalib
 libvidstab.so.1.2 vid.stab
@@ -3660,7 +3651,6 @@ libwebpdecoder.so.3 libwebp
 libwebpdemux.so.2 libwebp
 libwebpmux.so.3 libwebp
 libwebp.so.7 libwebp
-libwfb.so xorg-server
 libwget.so.5 wget2
 libwindowmenu.so xfce4-panel
 libwind-private-samba.so samba
@@ -3901,7 +3891,6 @@ mod_dontdothat.so subversion
 mod_dumpio.so httpd
 mod_echo.so httpd
 mod_env.so httpd
-modesetting_drv.so xorg-server
 mod_expires.so httpd
 mod_ext_filter.so httpd
 mod_file_cache.so httpd

@@ -745,6 +745,7 @@ xfsdump	exec	/usr/bin/rsh	netkit-rsh	guess
 xfsprogs	import	dbus	PyQt6	guess
 xine-lib	exec	/usr/bin/umount	util-linux	guess
 xmh	exec	/usr/bin/rm	coreutils	guess
+xorg-server-xephyr	dlopen	libX11-xcb.so.1	libX11	guess
 xrdb	exec	/usr/bin/cpp	gcc	guess
 xsm	exec	/usr/bin/ssh	openssh	guess
 xterm	exec	/usr/bin/luit	luit	guess
