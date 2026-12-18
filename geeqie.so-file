@@ -3,7 +3,7 @@ libarchive.so.13
 libavformat.so.63
 libavutil.so.61
 libcairo.so.2
-libcfitsio.so.10
+libcfitsio.so.11
 libc.so.6
 libdjvulibre.so.21
 libexiv2.so.28

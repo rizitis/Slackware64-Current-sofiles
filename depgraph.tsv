@@ -5122,7 +5122,7 @@ geeqie	libarchive.so.13	libarchive
 geeqie	libavformat.so.63	ffmpeg
 geeqie	libavutil.so.61	ffmpeg
 geeqie	libcairo.so.2	cairo
-geeqie	libcfitsio.so.10	cfitsio
+geeqie	libcfitsio.so.11	cfitsio
 geeqie	libc.so.6	aaa_glibc-solibs
 geeqie	libc.so.6	glibc
 geeqie	libdjvulibre.so.21	djvulibre
@@ -5380,7 +5380,7 @@ gimp	libbabl-0.1.so.0	babl
 gimp	libbz2.so.1	aaa_libraries
 gimp	libbz2.so.1	bzip2
 gimp	libcairo.so.2	cairo
-gimp	libcfitsio.so.10	cfitsio
+gimp	libcfitsio.so.11	cfitsio
 gimp	libc.so.6	aaa_glibc-solibs
 gimp	libc.so.6	glibc
 gimp	libfontconfig.so.1	fontconfig
@@ -6874,7 +6874,7 @@ gv	libXinerama.so.1	libXinerama
 gv	libXmu.so.6	libXmu
 gv	libXpm.so.4	libXpm
 gv	libXt.so.6	libXt
-gwenview	libcfitsio.so.10	cfitsio
+gwenview	libcfitsio.so.11	cfitsio
 gwenview	libc.so.6	aaa_glibc-solibs
 gwenview	libc.so.6	glibc
 gwenview	libexiv2.so.28	exiv2
@@ -15904,7 +15904,7 @@ ksshaskpass	libstdc++.so.6	aaa_libraries
 ksshaskpass	libstdc++.so.6	gcc-g++
 kstars	ld-linux-x86-64.so.2	aaa_glibc-solibs
 kstars	ld-linux-x86-64.so.2	glibc
-kstars	libcfitsio.so.10	cfitsio
+kstars	libcfitsio.so.11	cfitsio
 kstars	libc.so.6	aaa_glibc-solibs
 kstars	libc.so.6	glibc
 kstars	libcurl.so.4	aaa_libraries
@@ -17359,7 +17359,7 @@ kxmlrpcclient5	libQt5Xml.so.5	qt5
 kxmlrpcclient5	libstdc++.so.6	aaa_libraries
 kxmlrpcclient5	libstdc++.so.6	gcc-g++
 labplot	libcantorlibs.so.28	cantor
-labplot	libcfitsio.so.10	cfitsio
+labplot	libcfitsio.so.11	cfitsio
 labplot	libc.so.6	aaa_glibc-solibs
 labplot	libc.so.6	glibc
 labplot	libfftw3.so.3	fftw
@@ -18302,7 +18302,7 @@ libindicator	libpangocairo-1.0.so.0	pango
 libindicator	libpangoft2-1.0.so.0	pango
 libindicator	libz.so.1	aaa_libraries
 libindicator	libz.so.1	zlib
-libindi	libcfitsio.so.10	cfitsio
+libindi	libcfitsio.so.11	cfitsio
 libindi	libc.so.6	aaa_glibc-solibs
 libindi	libc.so.6	glibc
 libindi	libcurl.so.4	aaa_libraries
@@ -19525,7 +19525,7 @@ libvdpau	libX11.so.6	libX11
 libvdpau	libXext.so.6	libXext
 libvips	libarchive.so.13	libarchive
 libvips	libcairo.so.2	cairo
-libvips	libcfitsio.so.10	cfitsio
+libvips	libcfitsio.so.11	cfitsio
 libvips	libc.so.6	aaa_glibc-solibs
 libvips	libc.so.6	glibc
 libvips	libexif.so.12	libexif
@@ -26836,15 +26836,12 @@ samba	libpanelw.so.6	aaa_libraries
 samba	libpanelw.so.6	ncurses
 samba	libpopt.so.0	aaa_libraries
 samba	libpopt.so.0	popt
-samba	libpytalloc-util.cpython-314-x86-64-linux-gnu.so.2	talloc
 samba	libpython3.14.so.1.0	python3
 samba	libreadline.so.8	aaa_libraries
 samba	libreadline.so.8	readline
-samba	libtalloc.so.2	talloc
 samba	libtasn1.so.6	libtasn1
 samba	libtdb.so.1	aaa_libraries
 samba	libtdb.so.1	tdb
-samba	libtevent.so.0	tevent
 samba	libtinfo.so.6	aaa_libraries
 samba	libtinfo.so.6	ncurses
 samba	libtirpc.so.3	aaa_libraries
@@ -27740,7 +27737,7 @@ startup-notification	libxcb.so.1	libxcb
 startup-notification	libxcb-util.so.1	xcb-util
 stellarsolver	ld-linux-x86-64.so.2	aaa_glibc-solibs
 stellarsolver	ld-linux-x86-64.so.2	glibc
-stellarsolver	libcfitsio.so.10	cfitsio
+stellarsolver	libcfitsio.so.11	cfitsio
 stellarsolver	libc.so.6	aaa_glibc-solibs
 stellarsolver	libc.so.6	glibc
 stellarsolver	libgcc_s.so.1	aaa_libraries
@@ -28986,7 +28983,7 @@ wayland-utils	libdrm.so.2	libdrm
 wayland-utils	libwayland-client.so.0	wayland
 wcslib	ld-linux-x86-64.so.2	aaa_glibc-solibs
 wcslib	ld-linux-x86-64.so.2	glibc
-wcslib	libcfitsio.so.10	cfitsio
+wcslib	libcfitsio.so.11	cfitsio
 wcslib	libc.so.6	aaa_glibc-solibs
 wcslib	libc.so.6	glibc
 wcslib	libgfortran.so.5	gcc-gfortran

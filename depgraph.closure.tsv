@@ -119,8 +119,6 @@ MPlayer	pulseaudio	linked
 MPlayer	samba	linked
 MPlayer	sdl	linked
 MPlayer	speex	linked
-MPlayer	talloc	lib
-MPlayer	tevent	lib
 MPlayer	util-linux	lib
 Mako	python-MarkupSafe	hint:import
 Mako	python-babel	hint:import
@@ -589,8 +587,6 @@ akonadi-calendar-tools	sonnet	lib
 akonadi-calendar-tools	speex	lib
 akonadi-calendar-tools	syndication	lib
 akonadi-calendar-tools	syntax-highlighting	lib
-akonadi-calendar-tools	talloc	lib
-akonadi-calendar-tools	tevent	lib
 akonadi-calendar-tools	util-linux	lib
 akonadi-calendar-tools	wayland	lib
 akonadi-calendar-tools	xapian-core	lib
@@ -747,8 +743,6 @@ akonadi-calendar	sonnet	linked
 akonadi-calendar	speex	lib
 akonadi-calendar	syndication	lib
 akonadi-calendar	syntax-highlighting	linked
-akonadi-calendar	talloc	lib
-akonadi-calendar	tevent	lib
 akonadi-calendar	util-linux	lib
 akonadi-calendar	wayland	lib
 akonadi-calendar	xapian-core	lib
@@ -997,8 +991,6 @@ akonadi-import-wizard	sonnet	linked
 akonadi-import-wizard	speex	lib
 akonadi-import-wizard	syndication	lib
 akonadi-import-wizard	syntax-highlighting	linked
-akonadi-import-wizard	talloc	lib
-akonadi-import-wizard	tevent	lib
 akonadi-import-wizard	util-linux	lib
 akonadi-import-wizard	wayland	lib
 akonadi-import-wizard	xapian-core	lib
@@ -1319,8 +1311,6 @@ akonadiconsole	sonnet	linked
 akonadiconsole	speex	lib
 akonadiconsole	syndication	lib
 akonadiconsole	syntax-highlighting	linked
-akonadiconsole	talloc	lib
-akonadiconsole	tevent	lib
 akonadiconsole	util-linux	lib
 akonadiconsole	wayland	lib
 akonadiconsole	xapian-core	linked
@@ -1474,8 +1464,6 @@ akregator	sonnet	linked
 akregator	speex	lib
 akregator	syndication	linked
 akregator	syntax-highlighting	linked
-akregator	talloc	lib
-akregator	tevent	lib
 akregator	util-linux	lib
 akregator	wayland	lib
 akregator	xcb-util-keysyms	lib
@@ -1581,8 +1569,6 @@ alkimia	samba	lib
 alkimia	sonnet	linked
 alkimia	speex	lib
 alkimia	syndication	lib
-alkimia	talloc	lib
-alkimia	tevent	lib
 alkimia	util-linux	lib
 alkimia	wayland	lib
 alligator	aaa_glibc-solibs	linked
@@ -2003,8 +1989,6 @@ arianna	qt6-webengine	linked
 arianna	samba	lib
 arianna	solid	lib
 arianna	speex	lib
-arianna	talloc	lib
-arianna	tevent	lib
 arianna	util-linux	lib
 arianna	wayland	lib
 arianna	xcb-util-keysyms	lib
@@ -2242,8 +2226,6 @@ aubio	python-importlib_metadata	hint:import
 aubio	python-numpy	hint:import
 aubio	samba	lib
 aubio	speex	lib
-aubio	talloc	lib
-aubio	tevent	lib
 aubio	util-linux	lib
 audacious-plugins	SDL3	linked
 audacious-plugins	aaa_glibc-solibs	linked
@@ -2338,8 +2320,6 @@ audacious-plugins	pulseaudio	linked
 audacious-plugins	qt6	linked
 audacious-plugins	samba	lib
 audacious-plugins	speex	lib
-audacious-plugins	talloc	lib
-audacious-plugins	tevent	lib
 audacious-plugins	util-linux	lib
 audacious-plugins	wavpack	linked
 audacious-plugins	wayland	lib
@@ -3398,8 +3378,6 @@ calendarsupport	sonnet	linked
 calendarsupport	speex	lib
 calendarsupport	syndication	lib
 calendarsupport	syntax-highlighting	linked
-calendarsupport	talloc	lib
-calendarsupport	tevent	lib
 calendarsupport	util-linux	lib
 calendarsupport	wayland	lib
 calendarsupport	xapian-core	lib
@@ -3536,8 +3514,6 @@ calligra	samba	lib
 calligra	solid	linked
 calligra	sonnet	linked
 calligra	speex	lib
-calligra	talloc	lib
-calligra	tevent	lib
 calligra	threadweaver	lib
 calligra	util-linux	lib
 calligra	wayland	lib
@@ -3754,8 +3730,6 @@ cantor	sonnet	linked
 cantor	speex	lib
 cantor	syndication	lib
 cantor	syntax-highlighting	linked
-cantor	talloc	lib
-cantor	tevent	lib
 cantor	util-linux	lib
 cantor	wayland	lib
 cantor	xcb-util-keysyms	lib
@@ -4534,8 +4508,6 @@ digikam	sonnet	linked
 digikam	speex	lib
 digikam	syndication	lib
 digikam	syntax-highlighting	lib
-digikam	talloc	lib
-digikam	tevent	lib
 digikam	threadweaver	linked
 digikam	util-linux	lib
 digikam	v4l-utils	lib
@@ -4884,8 +4856,6 @@ dragon-media-backend	qcoro	linked
 dragon-media-backend	qt6	linked
 dragon-media-backend	samba	lib
 dragon-media-backend	speex	lib
-dragon-media-backend	talloc	lib
-dragon-media-backend	tevent	lib
 dragon-media-backend	util-linux	lib
 dragon	aaa_glibc-solibs	linked
 dragon	aaa_libraries	linked
@@ -5192,8 +5162,6 @@ elisa	qt6	linked
 elisa	samba	lib
 elisa	solid	linked
 elisa	speex	lib
-elisa	talloc	lib
-elisa	tevent	lib
 elisa	util-linux	lib
 elisa	wayland	lib
 elisa	xcb-util-keysyms	lib
@@ -5463,8 +5431,6 @@ eventviews	sonnet	lib
 eventviews	speex	lib
 eventviews	syndication	lib
 eventviews	syntax-highlighting	lib
-eventviews	talloc	lib
-eventviews	tevent	lib
 eventviews	util-linux	lib
 eventviews	wayland	lib
 eventviews	xapian-core	lib
@@ -5637,8 +5603,6 @@ falkon	qt6-webengine	linked
 falkon	samba	lib
 falkon	solid	lib
 falkon	speex	lib
-falkon	talloc	lib
-falkon	tevent	lib
 falkon	util-linux	lib
 falkon	wayland	lib
 falkon	xcb-util-keysyms	lib
@@ -5742,8 +5706,6 @@ fcitx5-chinese-addons	qt6	linked
 fcitx5-chinese-addons	qt6-webengine	linked
 fcitx5-chinese-addons	samba	lib
 fcitx5-chinese-addons	speex	lib
-fcitx5-chinese-addons	talloc	lib
-fcitx5-chinese-addons	tevent	lib
 fcitx5-chinese-addons	util-linux	lib
 fcitx5-configtool	aaa_glibc-solibs	linked
 fcitx5-configtool	aaa_libraries	linked
@@ -6072,8 +6034,6 @@ ffmpeg	pixman	lib
 ffmpeg	pulseaudio	linked
 ffmpeg	samba	linked
 ffmpeg	speex	linked
-ffmpeg	talloc	lib
-ffmpeg	tevent	lib
 ffmpeg	util-linux	lib
 ffmpeg	v4l-utils	linked
 ffmpeg	vid.stab	linked
@@ -6140,8 +6100,6 @@ ffmpegthumbnailer	pango	lib
 ffmpegthumbnailer	pixman	lib
 ffmpegthumbnailer	samba	lib
 ffmpegthumbnailer	speex	lib
-ffmpegthumbnailer	talloc	lib
-ffmpegthumbnailer	tevent	lib
 ffmpegthumbnailer	util-linux	lib
 ffmpegthumbnailer	vid.stab	lib
 ffmpegthumbnailer	vulkan-sdk	lib
@@ -6226,8 +6184,6 @@ ffmpegthumbs	qt6	linked
 ffmpegthumbs	samba	lib
 ffmpegthumbs	solid	lib
 ffmpegthumbs	speex	lib
-ffmpegthumbs	talloc	lib
-ffmpegthumbs	tevent	lib
 ffmpegthumbs	util-linux	lib
 ffmpegthumbs	vid.stab	lib
 ffmpegthumbs	vulkan-sdk	lib
@@ -6605,8 +6561,6 @@ freerdp	pixman	lib
 freerdp	pulseaudio	linked
 freerdp	samba	lib
 freerdp	speex	lib
-freerdp	talloc	lib
-freerdp	tevent	lib
 freerdp	util-linux	lib
 freerdp	v4l-utils	lib
 freerdp	vid.stab	lib
@@ -6713,9 +6667,7 @@ frei0r-plugins	pulseaudio	lib
 frei0r-plugins	qt6	lib
 frei0r-plugins	samba	lib
 frei0r-plugins	speex	lib
-frei0r-plugins	talloc	lib
 frei0r-plugins	tesseract	lib
-frei0r-plugins	tevent	lib
 frei0r-plugins	util-linux	lib
 frei0r-plugins	v4l-utils	lib
 frei0r-plugins	vid.stab	lib
@@ -7150,8 +7102,6 @@ geeqie	pixman	lib
 geeqie	poppler	linked
 geeqie	samba	lib
 geeqie	speex	lib
-geeqie	talloc	lib
-geeqie	tevent	lib
 geeqie	util-linux	lib
 geeqie	vid.stab	lib
 geeqie	vulkan-sdk	lib
@@ -7416,8 +7366,6 @@ ghostwriter	qt6-webengine	linked
 ghostwriter	samba	lib
 ghostwriter	sonnet	linked
 ghostwriter	speex	lib
-ghostwriter	talloc	lib
-ghostwriter	tevent	lib
 ghostwriter	util-linux	lib
 ghostwriter	wayland	lib
 gi-docgen	python-Jinja2	hint:import
@@ -7708,8 +7656,6 @@ glaxnimate	python3	linked
 glaxnimate	qt6	linked
 glaxnimate	samba	lib
 glaxnimate	speex	lib
-glaxnimate	talloc	lib
-glaxnimate	tevent	lib
 glaxnimate	util-linux	lib
 glaxnimate	wayland	lib
 glew	aaa_glibc-solibs	linked
@@ -8248,8 +8194,6 @@ grantlee-editor	sonnet	linked
 grantlee-editor	speex	lib
 grantlee-editor	syndication	lib
 grantlee-editor	syntax-highlighting	linked
-grantlee-editor	talloc	lib
-grantlee-editor	tevent	lib
 grantlee-editor	util-linux	lib
 grantlee-editor	wayland	lib
 grantlee-editor	xcb-util-keysyms	lib
@@ -8716,8 +8660,6 @@ gst-plugins-libav	pango	lib
 gst-plugins-libav	pixman	lib
 gst-plugins-libav	samba	lib
 gst-plugins-libav	speex	lib
-gst-plugins-libav	talloc	lib
-gst-plugins-libav	tevent	lib
 gst-plugins-libav	util-linux	lib
 gst-plugins-libav	vid.stab	lib
 gst-plugins-libav	vulkan-sdk	lib
@@ -9201,8 +9143,6 @@ gvfs	p11-kit	lib
 gvfs	polkit	linked
 gvfs	samba	linked
 gvfs	sqlite	lib
-gvfs	talloc	lib
-gvfs	tevent	lib
 gvfs	udisks2	linked
 gvfs	util-linux	lib
 gwenview	LibRaw	lib
@@ -9433,8 +9373,6 @@ haruna	qt6	linked
 haruna	samba	lib
 haruna	solid	lib
 haruna	speex	lib
-haruna	talloc	lib
-haruna	tevent	lib
 haruna	util-linux	lib
 haruna	v4l-utils	lib
 haruna	vid.stab	lib
@@ -10027,8 +9965,6 @@ incidenceeditor	sonnet	linked
 incidenceeditor	speex	lib
 incidenceeditor	syndication	lib
 incidenceeditor	syntax-highlighting	linked
-incidenceeditor	talloc	lib
-incidenceeditor	tevent	lib
 incidenceeditor	util-linux	lib
 incidenceeditor	wayland	lib
 incidenceeditor	xapian-core	lib
@@ -10462,8 +10398,6 @@ k3b	solid	linked
 k3b	speex	lib
 k3b	syndication	lib
 k3b	taglib	linked
-k3b	talloc	lib
-k3b	tevent	lib
 k3b	util-linux	lib
 k3b	wayland	lib
 k3b	xcb-util-keysyms	lib
@@ -10842,8 +10776,6 @@ kalarm	sonnet	linked
 kalarm	speex	lib
 kalarm	syndication	lib
 kalarm	syntax-highlighting	lib
-kalarm	talloc	lib
-kalarm	tevent	lib
 kalarm	util-linux	lib
 kalarm	v4l-utils	lib
 kalarm	vid.stab	lib
@@ -10945,8 +10877,6 @@ kalgebra	qt6	linked
 kalgebra	qt6-webengine	linked
 kalgebra	samba	lib
 kalgebra	speex	lib
-kalgebra	talloc	lib
-kalgebra	tevent	lib
 kalgebra	util-linux	lib
 kalgebra	wayland	lib
 kalk	aaa_glibc-solibs	linked
@@ -13630,8 +13560,6 @@ kdenlive	sonnet	linked
 kdenlive	spdlog	lib
 kdenlive	speex	lib
 kdenlive	syndication	lib
-kdenlive	talloc	lib
-kdenlive	tevent	lib
 kdenlive	util-linux	lib
 kdenlive	wayland	lib
 kdenlive	xcb-util-keysyms	lib
@@ -13801,8 +13729,6 @@ kdepim-addons	sonnet	linked
 kdepim-addons	speex	lib
 kdepim-addons	syndication	lib
 kdepim-addons	syntax-highlighting	linked
-kdepim-addons	talloc	lib
-kdepim-addons	tevent	lib
 kdepim-addons	util-linux	lib
 kdepim-addons	wayland	lib
 kdepim-addons	xapian-core	lib
@@ -13965,8 +13891,6 @@ kdepim-runtime	sonnet	linked
 kdepim-runtime	speex	lib
 kdepim-runtime	syndication	lib
 kdepim-runtime	syntax-highlighting	linked
-kdepim-runtime	talloc	lib
-kdepim-runtime	tevent	lib
 kdepim-runtime	util-linux	lib
 kdepim-runtime	wayland	lib
 kdepim-runtime	xapian-core	lib
@@ -14089,8 +14013,6 @@ kdeplasma-addons	samba	lib
 kdeplasma-addons	solid	lib
 kdeplasma-addons	sonnet	linked
 kdeplasma-addons	speex	lib
-kdeplasma-addons	talloc	lib
-kdeplasma-addons	tevent	lib
 kdeplasma-addons	util-linux	lib
 kdeplasma-addons	wayland	lib
 kdeplasma-addons	xcb-util-keysyms	lib
@@ -14343,8 +14265,6 @@ kdev-php	sonnet	lib
 kdev-php	speex	lib
 kdev-php	syndication	lib
 kdev-php	syntax-highlighting	linked
-kdev-php	talloc	lib
-kdev-php	tevent	lib
 kdev-php	threadweaver	linked
 kdev-php	util-linux	lib
 kdev-php	wayland	lib
@@ -14580,8 +14500,6 @@ kdevelop	sqlite	lib
 kdevelop	subversion	linked
 kdevelop	syndication	lib
 kdevelop	syntax-highlighting	linked
-kdevelop	talloc	lib
-kdevelop	tevent	lib
 kdevelop	threadweaver	linked
 kdevelop	utf8proc	lib
 kdevelop	util-linux	lib
@@ -15269,8 +15187,6 @@ kfilemetadata	qt6	linked
 kfilemetadata	samba	lib
 kfilemetadata	speex	lib
 kfilemetadata	taglib	linked
-kfilemetadata	talloc	lib
-kfilemetadata	tevent	lib
 kfilemetadata	util-linux	lib
 kfilemetadata5	aaa_glibc-solibs	linked
 kfilemetadata5	aaa_libraries	linked
@@ -15349,8 +15265,6 @@ kfilemetadata5	qt5	linked
 kfilemetadata5	samba	lib
 kfilemetadata5	speex	lib
 kfilemetadata5	taglib	linked
-kfilemetadata5	talloc	lib
-kfilemetadata5	tevent	lib
 kfilemetadata5	util-linux	lib
 kfind	aaa_glibc-solibs	linked
 kfind	aaa_libraries	linked
@@ -16163,8 +16077,6 @@ khelpcenter	qt6-webengine	linked
 khelpcenter	samba	lib
 khelpcenter	solid	lib
 khelpcenter	speex	lib
-khelpcenter	talloc	lib
-khelpcenter	tevent	lib
 khelpcenter	util-linux	lib
 khelpcenter	wayland	lib
 khelpcenter	xapian-core	linked
@@ -16998,8 +16910,6 @@ kimagemapeditor	qt6-webengine	linked
 kimagemapeditor	samba	lib
 kimagemapeditor	solid	lib
 kimagemapeditor	speex	lib
-kimagemapeditor	talloc	lib
-kimagemapeditor	tevent	lib
 kimagemapeditor	util-linux	lib
 kimagemapeditor	wayland	lib
 kimagemapeditor	xcb-util-keysyms	lib
@@ -17299,8 +17209,6 @@ kio-extras	samba	linked
 kio-extras	solid	linked
 kio-extras	syntax-highlighting	linked
 kio-extras	taglib	linked
-kio-extras	talloc	lib
-kio-extras	tevent	lib
 kio-extras	util-linux	lib
 kio-extras	wayland	lib
 kio-extras	xcb-util-keysyms	lib
@@ -18348,8 +18256,6 @@ klevernotes	qt6	linked
 klevernotes	qt6-webengine	linked
 klevernotes	samba	lib
 klevernotes	speex	lib
-klevernotes	talloc	lib
-klevernotes	tevent	lib
 klevernotes	util-linux	lib
 klevernotes	wayland	lib
 klickety	aaa_glibc-solibs	linked
@@ -18809,8 +18715,6 @@ kmail	sonnet	linked
 kmail	speex	lib
 kmail	syndication	lib
 kmail	syntax-highlighting	linked
-kmail	talloc	lib
-kmail	tevent	lib
 kmail	util-linux	lib
 kmail	wayland	lib
 kmail	xapian-core	lib
@@ -19559,8 +19463,6 @@ kmymoney	solid	lib
 kmymoney	sonnet	linked
 kmymoney	speex	lib
 kmymoney	syndication	lib
-kmymoney	talloc	lib
-kmymoney	tevent	lib
 kmymoney	util-linux	lib
 kmymoney	wayland	lib
 kmymoney	xcb-util-keysyms	lib
@@ -20533,8 +20435,6 @@ konqueror	samba	lib
 konqueror	solid	linked
 konqueror	sonnet	linked
 konqueror	speex	lib
-konqueror	talloc	lib
-konqueror	tevent	lib
 konqueror	util-linux	lib
 konqueror	wayland	lib
 konqueror	xcb-util-keysyms	lib
@@ -20803,8 +20703,6 @@ kontact	sonnet	linked
 kontact	speex	lib
 kontact	syndication	lib
 kontact	syntax-highlighting	linked
-kontact	talloc	lib
-kontact	tevent	lib
 kontact	util-linux	lib
 kontact	wayland	lib
 kontact	xcb-util-keysyms	lib
@@ -21168,8 +21066,6 @@ korganizer	sonnet	linked
 korganizer	speex	lib
 korganizer	syndication	lib
 korganizer	syntax-highlighting	linked
-korganizer	talloc	lib
-korganizer	tevent	lib
 korganizer	util-linux	lib
 korganizer	wayland	lib
 korganizer	xapian-core	lib
@@ -21639,8 +21535,6 @@ kpipewire	pixman	lib
 kpipewire	qt6	linked
 kpipewire	samba	lib
 kpipewire	speex	lib
-kpipewire	talloc	lib
-kpipewire	tevent	lib
 kpipewire	util-linux	lib
 kpipewire	vid.stab	lib
 kpipewire	vulkan-sdk	lib
@@ -22023,8 +21917,6 @@ krdc	qtkeychain	linked
 krdc	samba	lib
 krdc	solid	linked
 krdc	speex	lib
-krdc	talloc	lib
-krdc	tevent	lib
 krdc	util-linux	lib
 krdc	v4l-utils	lib
 krdc	vid.stab	lib
@@ -22144,8 +22036,6 @@ krdp	qt6	linked
 krdp	qtkeychain	linked
 krdp	samba	lib
 krdp	speex	lib
-krdp	talloc	lib
-krdp	tevent	lib
 krdp	util-linux	lib
 krdp	v4l-utils	lib
 krdp	vid.stab	lib
@@ -24307,8 +24197,6 @@ ktorrent	solid	linked
 ktorrent	speex	lib
 ktorrent	syndication	linked
 ktorrent	taglib	linked
-ktorrent	talloc	lib
-ktorrent	tevent	lib
 ktorrent	util-linux	lib
 ktorrent	wayland	lib
 ktorrent	xcb-util-keysyms	lib
@@ -27314,8 +27202,6 @@ libksieve	sonnet	linked
 libksieve	speex	lib
 libksieve	syndication	lib
 libksieve	syntax-highlighting	linked
-libksieve	talloc	lib
-libksieve	tevent	lib
 libksieve	util-linux	lib
 libksieve	wayland	lib
 libksieve	xcb-util-keysyms	lib
@@ -28812,8 +28698,6 @@ mailcommon	sonnet	linked
 mailcommon	speex	lib
 mailcommon	syndication	lib
 mailcommon	syntax-highlighting	linked
-mailcommon	talloc	lib
-mailcommon	tevent	lib
 mailcommon	util-linux	lib
 mailcommon	wayland	lib
 mailcommon	xapian-core	lib
@@ -29024,8 +28908,6 @@ marble	qt6-webengine	linked
 marble	samba	lib
 marble	solid	lib
 marble	speex	lib
-marble	talloc	lib
-marble	tevent	lib
 marble	util-linux	lib
 marble	wayland	lib
 marble	xcb-util-keysyms	lib
@@ -29374,8 +29256,6 @@ mbox-importer	sonnet	linked
 mbox-importer	speex	lib
 mbox-importer	syndication	lib
 mbox-importer	syntax-highlighting	linked
-mbox-importer	talloc	lib
-mbox-importer	tevent	lib
 mbox-importer	util-linux	lib
 mbox-importer	wayland	lib
 mbox-importer	xapian-core	lib
@@ -29578,8 +29458,6 @@ merkuro	sonnet	linked
 merkuro	speex	lib
 merkuro	syndication	lib
 merkuro	syntax-highlighting	linked
-merkuro	talloc	lib
-merkuro	tevent	lib
 merkuro	util-linux	lib
 merkuro	wayland	lib
 merkuro	xapian-core	lib
@@ -29763,8 +29641,6 @@ messagelib	sonnet	linked
 messagelib	speex	lib
 messagelib	syndication	lib
 messagelib	syntax-highlighting	linked
-messagelib	talloc	lib
-messagelib	tevent	lib
 messagelib	util-linux	lib
 messagelib	wayland	lib
 messagelib	xapian-core	lib
@@ -29975,8 +29851,6 @@ minuet	pulseaudio	lib
 minuet	qt6	linked
 minuet	samba	lib
 minuet	speex	lib
-minuet	talloc	lib
-minuet	tevent	lib
 minuet	util-linux	lib
 minuet	wayland	lib
 mkcomposecache	aaa_glibc-solibs	linked
@@ -30107,9 +29981,7 @@ mlt	samba	lib
 mlt	sox	linked
 mlt	speex	lib
 mlt	speexdsp	lib
-mlt	talloc	lib
 mlt	tesseract	lib
-mlt	tevent	lib
 mlt	util-linux	lib
 mlt	v4l-utils	lib
 mlt	vid.stab	linked
@@ -30430,8 +30302,6 @@ mpv-mpris	pango	lib
 mpv-mpris	pixman	lib
 mpv-mpris	samba	lib
 mpv-mpris	speex	lib
-mpv-mpris	talloc	lib
-mpv-mpris	tevent	lib
 mpv-mpris	util-linux	lib
 mpv	SDL2	linked
 mpv	aaa_glibc-solibs	linked
@@ -30523,8 +30393,6 @@ mpv	pixman	lib
 mpv	pulseaudio	linked
 mpv	samba	lib
 mpv	speex	lib
-mpv	talloc	lib
-mpv	tevent	lib
 mpv	util-linux	lib
 mpv	v4l-utils	lib
 mpv	vid.stab	lib
@@ -30626,8 +30494,6 @@ mpvqt	pulseaudio	lib
 mpvqt	qt6	linked
 mpvqt	samba	lib
 mpvqt	speex	lib
-mpvqt	talloc	lib
-mpvqt	tevent	lib
 mpvqt	util-linux	lib
 mpvqt	v4l-utils	lib
 mpvqt	vid.stab	lib
@@ -31328,9 +31194,7 @@ opencv	python-numpy	hint:import
 opencv	qt6	linked
 opencv	samba	lib
 opencv	speex	lib
-opencv	talloc	lib
 opencv	tesseract	linked
-opencv	tevent	lib
 opencv	util-linux	lib
 opencv	v4l-utils	lib
 opencv	vid.stab	lib
@@ -31814,8 +31678,6 @@ parley	solid	lib
 parley	sonnet	linked
 parley	speex	lib
 parley	syndication	lib
-parley	talloc	lib
-parley	tevent	lib
 parley	util-linux	lib
 parley	wayland	lib
 parley	xcb-util-keysyms	lib
@@ -32144,8 +32006,6 @@ phonon-backend-mpv	qt5	linked
 phonon-backend-mpv	qt6	linked
 phonon-backend-mpv	samba	lib
 phonon-backend-mpv	speex	lib
-phonon-backend-mpv	talloc	lib
-phonon-backend-mpv	tevent	lib
 phonon-backend-mpv	util-linux	lib
 phonon-backend-mpv	v4l-utils	lib
 phonon-backend-mpv	vid.stab	lib
@@ -32491,8 +32351,6 @@ pim-data-exporter	sonnet	linked
 pim-data-exporter	speex	lib
 pim-data-exporter	syndication	lib
 pim-data-exporter	syntax-highlighting	linked
-pim-data-exporter	talloc	lib
-pim-data-exporter	tevent	lib
 pim-data-exporter	util-linux	lib
 pim-data-exporter	wayland	lib
 pim-data-exporter	xapian-core	lib
@@ -32624,8 +32482,6 @@ pim-sieve-editor	sonnet	linked
 pim-sieve-editor	speex	lib
 pim-sieve-editor	syndication	lib
 pim-sieve-editor	syntax-highlighting	linked
-pim-sieve-editor	talloc	lib
-pim-sieve-editor	tevent	lib
 pim-sieve-editor	util-linux	lib
 pim-sieve-editor	wayland	lib
 pim-sieve-editor	xcb-util-keysyms	lib
@@ -32855,8 +32711,6 @@ pipewire	pulseaudio	linked
 pipewire	samba	lib
 pipewire	sbc	linked
 pipewire	speex	lib
-pipewire	talloc	lib
-pipewire	tevent	lib
 pipewire	util-linux	lib
 pipewire	vid.stab	lib
 pipewire	vulkan-sdk	linked
@@ -33021,8 +32875,6 @@ plasma-bigscreen	qt6-webengine	linked
 plasma-bigscreen	samba	lib
 plasma-bigscreen	solid	linked
 plasma-bigscreen	speex	lib
-plasma-bigscreen	talloc	lib
-plasma-bigscreen	tevent	lib
 plasma-bigscreen	util-linux	lib
 plasma-bigscreen	wayland	lib
 plasma-bigscreen	xcb-util-keysyms	lib
@@ -35460,8 +35312,6 @@ qt5	samba	lib
 qt5	speech-dispatcher	linked
 qt5	speex	lib
 qt5	sqlite	linked
-qt5	talloc	lib
-qt5	tevent	lib
 qt5	util-linux	lib
 qt5	wayland	linked
 qt5	xcb-util	lib
@@ -35544,8 +35394,6 @@ qt6-webengine	pixman	lib
 qt6-webengine	qt6	linked
 qt6-webengine	samba	lib
 qt6-webengine	speex	lib
-qt6-webengine	talloc	lib
-qt6-webengine	tevent	lib
 qt6-webengine	util-linux	lib
 qt6-webengine	vulkan-sdk	hint:dlopen
 qt6	aaa_glibc-solibs	linked
@@ -35662,8 +35510,6 @@ qt6	samba	lib
 qt6	speech-dispatcher	linked
 qt6	speex	lib
 qt6	sqlite	linked
-qt6	talloc	lib
-qt6	tevent	lib
 qt6	util-linux	lib
 qt6	vulkan-sdk	hint:dlopen
 qt6	wayland	linked
@@ -35978,8 +35824,6 @@ samba	pam	linked
 samba	python-dnspython	hint:import
 samba	python-markdown	hint:import
 samba	python3	linked
-samba	talloc	linked
-samba	tevent	linked
 sane	aaa_glibc-solibs	linked
 sane	aaa_libraries	linked
 sane	at-spi2-core	linked
@@ -36801,9 +36645,7 @@ spectacle	qt6	linked
 spectacle	samba	lib
 spectacle	solid	lib
 spectacle	speex	lib
-spectacle	talloc	lib
 spectacle	tesseract	linked
-spectacle	tevent	lib
 spectacle	util-linux	lib
 spectacle	vid.stab	lib
 spectacle	vulkan-sdk	lib
@@ -36948,8 +36790,6 @@ ssr	pulseaudio	linked
 ssr	qt5	linked
 ssr	samba	lib
 ssr	speex	lib
-ssr	talloc	lib
-ssr	tevent	lib
 ssr	util-linux	lib
 ssr	v4l-utils	linked
 startup-notification	aaa_glibc-solibs	linked
@@ -37191,8 +37031,6 @@ subtitlecomposer	samba	lib
 subtitlecomposer	solid	linked
 subtitlecomposer	sonnet	linked
 subtitlecomposer	speex	lib
-subtitlecomposer	talloc	lib
-subtitlecomposer	tevent	lib
 subtitlecomposer	util-linux	lib
 subtitlecomposer	v4l-utils	lib
 subtitlecomposer	vid.stab	lib
@@ -37524,6 +37362,7 @@ taglib	aaa_glibc-solibs	linked
 taglib	aaa_libraries	linked
 talloc	aaa_glibc-solibs	linked
 talloc	python3	linked
+talloc	samba	hint:dlopen
 tar	aaa_glibc-solibs	linked
 tar	aaa_libraries	linked
 tar	netkit-rsh	hint:exec
@@ -37585,6 +37424,7 @@ tesseract	pango	linked
 tesseract	pixman	lib
 tesseract	util-linux	lib
 tevent	aaa_glibc-solibs	linked
+tevent	samba	hint:dlopen
 tevent	talloc	linked
 texinfo	aaa_glibc-solibs	linked
 texinfo	aaa_libraries	linked
@@ -37942,8 +37782,6 @@ tumbler	pixman	lib
 tumbler	poppler	linked
 tumbler	samba	lib
 tumbler	speex	lib
-tumbler	talloc	lib
-tumbler	tevent	lib
 tumbler	util-linux	lib
 tumbler	vid.stab	lib
 tumbler	vulkan-sdk	lib
@@ -40224,8 +40062,6 @@ xine-lib	pulseaudio	linked
 xine-lib	samba	linked
 xine-lib	sdl	linked
 xine-lib	speex	lib
-xine-lib	talloc	lib
-xine-lib	tevent	lib
 xine-lib	util-linux	lib
 xine-lib	v4l-utils	linked
 xine-lib	wavpack	linked
@@ -40810,8 +40646,6 @@ xscreensaver	pango	linked
 xscreensaver	pixman	lib
 xscreensaver	samba	lib
 xscreensaver	speex	lib
-xscreensaver	talloc	lib
-xscreensaver	tevent	lib
 xscreensaver	util-linux	lib
 xscreensaver	wayland	linked
 xset	aaa_glibc-solibs	linked
@@ -41188,8 +41022,6 @@ zanshin	sonnet	lib
 zanshin	speex	lib
 zanshin	syndication	lib
 zanshin	syntax-highlighting	lib
-zanshin	talloc	lib
-zanshin	tevent	lib
 zanshin	util-linux	lib
 zanshin	wayland	lib
 zanshin	xapian-core	lib

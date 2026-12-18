@@ -5,7 +5,7 @@ libasound.so.2
 libbabl-0.1.so.0
 libbz2.so.1
 libcairo.so.2
-libcfitsio.so.10
+libcfitsio.so.11
 libc.so.6
 libfontconfig.so.1
 libfreetype.so.6

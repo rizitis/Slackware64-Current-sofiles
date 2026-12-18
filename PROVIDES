@@ -773,7 +773,7 @@ libcdio.so.21 libcdio
 libcdio++.so.2 libcdio
 libcdt.so.6 graphviz
 libcec.so.8 libcec
-libcfitsio.so.10 cfitsio
+libcfitsio.so.11 cfitsio
 libcgraph.so.10 graphviz
 libcgroup.so.3 libcgroup
 libCHARSET3-private-samba.so samba
@@ -2570,7 +2570,7 @@ libnsssysinit.so mozilla-nss
 libnssutil3.so mozilla-nss
 libnss_winbind.so.2 samba
 libnss_wins.so.2 samba
-libntfs-3g.so.92 ntfs-3g
+libntfs-3g.so.93 ntfs-3g
 libntlm.so.3 cyrus-sasl
 libnutclient.so.2 nut
 libnutclientstub.so.1 nut
@@ -2901,6 +2901,7 @@ libpw-v4l2.so pipewire
 libpxbackend-1.0.so libproxy
 libPyImath_Python3_14-3_2.so.30 Imath
 libpyldb-util.cpython-314-x86-64-linux-gnu-private-samba.so samba
+libpytalloc-util.cpython-314-x86-64-linux-gnu-private-samba.so samba
 libpytalloc-util.cpython-314-x86-64-linux-gnu.so.2 talloc
 libpython2.7.so.1.0 python2
 libpython3.14.so.1.0 python3
@@ -3460,6 +3461,7 @@ libtag_c.so.2 taglib
 libtaglibmetadata.so kid3
 libtag.so.1 aaa_libraries
 libtag.so.2 taglib
+libtalloc-private-samba.so samba
 libtalloc-report-printf-private-samba.so samba
 libtalloc-report-private-samba.so samba
 libtalloc.so.2 talloc
@@ -3475,6 +3477,7 @@ libtdb.so.1 tdb
 libtdb-wrap-private-samba.so samba
 libtermcap.so.2 aaa_libraries
 libtesseract.so.5 tesseract
+libtevent-private-samba.so samba
 libtevent.so.0 tevent
 libtevent-util.so.0 samba
 libtexinfo-convert.so.1 texinfo
@@ -4349,6 +4352,7 @@ sync bash
 syncops.so samba
 syncprov.so.2 openldap
 system_group.so sudo
+talloc.cpython-314-x86_64-linux-gnu.so samba
 talloc.cpython-314-x86_64-linux-gnu.so talloc
 tcl.so pidgin
 tdb2.so samba
@@ -4356,6 +4360,7 @@ tdb.cpython-314-x86_64-linux-gnu.so tdb
 tdb.so samba
 tee bash
 test.so.0 krb5
+_tevent.cpython-314-x86_64-linux-gnu.so samba
 _tevent.cpython-314-x86_64-linux-gnu.so tevent
 tex-filter.so aspell
 texinfo-filter.so aspell

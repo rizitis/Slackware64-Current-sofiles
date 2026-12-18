@@ -117,7 +117,7 @@ libprinter-driver-private-samba.so
 libprinting-migrate-private-samba.so
 libprocess-model-private-samba.so
 libpyldb-util.cpython-314-x86-64-linux-gnu-private-samba.so
-libpytalloc-util.cpython-314-x86-64-linux-gnu.so.2
+libpytalloc-util.cpython-314-x86-64-linux-gnu-private-samba.so
 libpython3.14.so.1.0
 libquic-private-samba.so
 libreadline.so.8
@@ -162,13 +162,13 @@ libsmbpasswdparser-private-samba.so
 libsocket-blocking-private-samba.so
 libstable-sort-private-samba.so
 libsys-rw-private-samba.so
+libtalloc-private-samba.so
 libtalloc-report-printf-private-samba.so
 libtalloc-report-private-samba.so
-libtalloc.so.2
 libtasn1.so.6
 libtdb.so.1
 libtdb-wrap-private-samba.so
-libtevent.so.0
+libtevent-private-samba.so
 libtevent-util.so.0
 libtime-basic-private-samba.so
 libtinfo.so.6

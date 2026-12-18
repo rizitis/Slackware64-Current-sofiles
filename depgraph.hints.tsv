@@ -710,9 +710,11 @@ system-config-printer	import	dbus	PyQt6	guess
 system-config-printer	import	gi	pygobject3	guess
 sysvinit	exec	/usr/bin/mount	util-linux	guess
 sysvinit	exec	/usr/bin/sulogin	shadow	guess
+talloc	dlopen	talloc.cpython-314-x86_64-linux-gnu.so	samba	guess
 tar	exec	/usr/bin/rsh	netkit-rsh	guess
 tcsh	exec	/usr/bin/login	util-linux	guess
 telnet	exec	/usr/bin/login	util-linux	guess
+tevent	dlopen	_tevent.cpython-314-x86_64-linux-gnu.so	samba	guess
 tin	exec	/usr/bin/gpg	gnupg2	guess
 tin	exec	/usr/bin/ispell	ispell	guess
 tin	exec	/usr/bin/lpr	cups	guess
