@@ -14588,17 +14588,6 @@ kdiagram	openssl	lib
 kdiagram	openssl-solibs	lib
 kdiagram	pcre2	lib
 kdiagram	qt6	linked
-kdiagram5	aaa_glibc-solibs	linked
-kdiagram5	aaa_libraries	linked
-kdiagram5	icu4c	lib
-kdiagram5	libX11	lib
-kdiagram5	libXau	lib
-kdiagram5	libXdmcp	lib
-kdiagram5	libXext	lib
-kdiagram5	libglvnd	lib
-kdiagram5	libxcb	lib
-kdiagram5	pcre2	lib
-kdiagram5	qt5	linked
 kdialog	aaa_glibc-solibs	linked
 kdialog	aaa_libraries	linked
 kdialog	breeze-icons	lib

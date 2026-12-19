@@ -70,7 +70,6 @@ ap/sysstat
 ap/undervolt
 ap/vorbis-tools
 ap/xorriso
-ap/zsh
 e/emacspeak
 a/cpufrequtils
 a/cryptsetup
@@ -85,6 +84,7 @@ a/quota
 a/sysvinit-functions
 a/xfsprogs
 a/zerofree
+a/zsh
 d/automake
 d/ccache
 d/clisp

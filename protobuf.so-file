@@ -84,6 +84,6 @@ libm.so.6
 libprotobuf.so.37
 libprotoc.so.37
 libstdc++.so.6
-libutf8_range.so.37.0.0
-libutf8_validity.so.37.0.0
+libutf8_range.so.37.1.0
+libutf8_validity.so.37.1.0
 libz.so.1

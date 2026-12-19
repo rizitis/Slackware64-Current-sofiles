@@ -1760,7 +1760,6 @@ libkbookmarkmodel_private.so.6 keditbookmarks
 libkcardgame.so kpat
 libKCddb6.so.5 libkcddb
 libKChart6.so.3 kdiagram
-libKChart.so.2 kdiagram5
 libkcmcontrolsplugin.so kdeclarative5
 libkcm_firewall_core.so plasma-firewall
 libkcm_krdc_rdpplugin.so krdc
@@ -2041,7 +2040,6 @@ libKF6XmlGui.so.6 kxmlgui
 libkfontinst.so.6 plasma-workspace
 libkfontinstui.so.6 plasma-workspace
 libKGantt6.so.3 kdiagram
-libKGantt.so.2 kdiagram5
 libkgetcore.so.6 kget
 libKGlobalAccelD.so.0 kglobalacceld
 libkglobalaccelmodel.so.6 plasma-desktop
@@ -3572,8 +3570,8 @@ libusbredirhost.so.1 usbredir
 libusbredirparser.so.1 usbredir
 libutempter.so.0 utempter
 libutf8proc.so.3 utf8proc
-libutf8_range.so.37.0.0 protobuf
-libutf8_validity.so.37.0.0 protobuf
+libutf8_range.so.37.1.0 protobuf
+libutf8_validity.so.37.1.0 protobuf
 libutil-crypt-private-samba.so samba
 libutil-reg-private-samba.so samba
 libutil-setid-private-samba.so samba

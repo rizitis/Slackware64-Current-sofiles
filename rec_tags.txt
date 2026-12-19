@@ -630,7 +630,6 @@ kdevelop
 kdevelop-pg-qt
 kdf
 kdiagram
-kdiagram5
 kdialog
 kdiamond
 kdnssd

@@ -70,7 +70,6 @@ sysstat
 undervolt
 vorbis-tools
 xorriso
-zsh
 emacspeak
 cpufrequtils
 cryptsetup
@@ -85,6 +84,7 @@ quota
 sysvinit-functions
 xfsprogs
 zerofree
+zsh
 automake
 ccache
 clisp

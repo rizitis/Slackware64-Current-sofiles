@@ -630,7 +630,6 @@ kde/kdevelop
 kde/kdevelop-pg-qt
 kde/kdf
 kde/kdiagram
-kde/kdiagram5
 kde/kdialog
 kde/kdiamond
 kde/kdnssd
