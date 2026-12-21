@@ -30816,7 +30816,6 @@ nodejs	aaa_libraries	linked
 nodejs	brotli	linked
 nodejs	libuv	linked
 nodejs	nghttp2	linked
-nodejs	nghttp3	linked
 nodejs	openssl	linked
 nodejs	openssl-solibs	linked
 nodejs	python-packaging	hint:import

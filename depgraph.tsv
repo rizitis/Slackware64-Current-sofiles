@@ -22360,7 +22360,6 @@ nodejs	libgcc_s.so.1	gcc
 nodejs	libm.so.6	aaa_glibc-solibs
 nodejs	libm.so.6	glibc
 nodejs	libnghttp2.so.14	nghttp2
-nodejs	libnghttp3.so.9	nghttp3
 nodejs	libssl.so.3	openssl
 nodejs	libssl.so.3	openssl-solibs
 nodejs	libstdc++.so.6	aaa_libraries
