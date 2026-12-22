@@ -724,7 +724,6 @@ kmenuedit
 kmime
 kmines
 kmix
-kmoretools
 kmousetool
 kmouth
 kmplot
@@ -761,7 +760,6 @@ kparts5
 kpat
 kpeople
 kpeople5
-kpeoplevcard
 kpimtextedit
 kpipewire
 kpkpass

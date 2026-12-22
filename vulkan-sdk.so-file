@@ -6,7 +6,6 @@ libgcc_s.so.1
 libglslang-default-resource-limits.so.16
 libglslang.so.16
 libGLX.so.0
-liblz4.so.1
 libm.so.6
 libOpenGL.so.0
 libpthread.so.0
@@ -27,4 +26,3 @@ libwayland-client.so.0
 libX11.so.6
 libxcb.so.1
 libz.so.1
-libzstd.so.1

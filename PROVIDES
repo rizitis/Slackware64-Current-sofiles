@@ -1124,7 +1124,7 @@ libfyaml.so.0 libfyaml
 libgail.so gtk+2
 libgailutil-3.so.0 gtk+3
 libgailutil.so.18 gtk+2
-libgallium-26.3.2.so mesa
+libgallium-26.3.3.so mesa
 libgarcon-1.so.0 garcon
 libgarcon-gtk3-1.so.0 garcon
 libgbm.so.1 mesa
@@ -1982,7 +1982,6 @@ libKF6KonqSettings.so.7 konqueror
 libKF6Konq.so.7 konqueror
 libKF6Mime.so.6 kmime
 libKF6ModemManagerQt.so.6 modemmanager-qt
-libKF6MoreTools.so.6 kmoretools
 libKF6NetworkManagerQt.so.6 networkmanager-qt
 libKF6NewStuffCore.so.6 knewstuff
 libKF6NewStuffWidgets.so.6 knewstuff

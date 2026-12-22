@@ -724,7 +724,6 @@ kde/kmenuedit
 kde/kmime
 kde/kmines
 kde/kmix
-kde/kmoretools
 kde/kmousetool
 kde/kmouth
 kde/kmplot
@@ -761,7 +760,6 @@ kde/kparts5
 kde/kpat
 kde/kpeople
 kde/kpeople5
-kde/kpeoplevcard
 kde/kpimtextedit
 kde/kpipewire
 kde/kpkpass
