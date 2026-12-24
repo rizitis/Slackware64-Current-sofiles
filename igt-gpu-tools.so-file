@@ -13,6 +13,8 @@ libi915_perf.so.1.5
 libigt.so.0
 libkmod.so.2
 libm.so.6
+libnl-3.so.200
+libnl-genl-3.so.200
 libpciaccess.so.0
 libpci.so.3
 libpixman-1.so.0

@@ -2,10 +2,15 @@ libasound.so.2
 libc.so.6
 libgmp.so.10
 libgnutls.so.30
+libgssapi_krb5.so.2
 libhogweed.so.6
 libnettle.so.8
+libpcsclite.so.1
+libpng16.so.16
 libsamplerate.so.0
 libtasn1.so.6
 libX11.so.6
 libXcursor.so.1
+libXfixes.so.3
+libXft.so.2
 libXrandr.so.2

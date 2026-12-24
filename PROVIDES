@@ -801,7 +801,6 @@ libclidns-private-samba.so samba
 libcli-ldap-common-private-samba.so samba
 libcli-ldap-private-samba.so samba
 libcli-nbt-private-samba.so samba
-libclipman.so xfce4-clipman-plugin
 libcli-smb-common-private-samba.so samba
 libcli.so pulseaudio
 libcli-spoolss-private-samba.so samba
@@ -3449,7 +3448,6 @@ libsysfs.so.2 aaa_libraries
 libsysfs.so.2 sysfsutils
 libsyslog.so.0 sysklogd
 libsys-rw-private-samba.so samba
-libsystemload.so xfce4-systemload-plugin
 libsystray.so xfce4-panel
 libt1.so.5 t1lib
 libt1x.so.5 t1lib
@@ -3771,7 +3769,6 @@ libxkbcommon.so.0 libxkbcommon
 libxkbcommon-x11.so.0 libxkbcommon
 libxkbfile.so.1 libxkbfile
 libxkbregistry.so.0 libxkbcommon
-libxkb.so xfce4-xkb-plugin
 libxklavier.so.16 libxklavier
 libxml2.so.16 libxml2
 libxml2.so.2 aaa_libraries
