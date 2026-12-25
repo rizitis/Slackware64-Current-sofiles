@@ -3738,7 +3738,6 @@ cargo-c	aaa_libraries	linked
 cargo-c	brotli	lib
 cargo-c	cyrus-sasl	lib
 cargo-c	e2fsprogs	lib
-cargo-c	libgit2	linked
 cargo-c	nghttp2	lib
 cargo-c	nghttp3	lib
 cargo-c	ngtcp2	lib
@@ -26149,6 +26148,7 @@ libgee	glib2	linked
 libgee	util-linux	lib
 libgit2	aaa_glibc-solibs	linked
 libgit2	aaa_libraries	linked
+libgit2	e2fsprogs	linked
 libgit2	openssl	linked
 libgit2	openssl-solibs	linked
 libglade	aaa_glibc-solibs	linked
@@ -35673,8 +35673,6 @@ rust	brotli	lib
 rust	coreutils	hint:exec
 rust	cyrus-sasl	lib
 rust	e2fsprogs	lib
-rust	libgit2	linked
-rust	libsecret	hint:dlopen
 rust	llvm	hint:import
 rust	nghttp2	lib
 rust	nghttp3	lib

@@ -1189,7 +1189,7 @@ libgiomm-2.4.so.1 glibmm
 libgiomm-2.68.so.1 glibmm2
 libgirepository-1.0.so.1 gobject-introspection
 libgirepository-2.0.so.0 glib2
-libgit2.so.1.9 libgit2
+libgit2.so.2.0 libgit2
 libgjs.so.0 gjs
 libgkcodecs.so mozilla-firefox
 libgkcodecs.so mozilla-thunderbird
@@ -2327,7 +2327,7 @@ lib-linux.so clisp
 liblldbIntelFeatures.so.23.1 llvm
 liblldb.so.23.1 llvm
 libLLVM.so.23.1 llvm
-libLLVM.so.23.1-rust-1.100.1-stable rust
+libLLVM.so.23.1-rust-1.101.0-stable rust
 libLLVMSPIRVLib.so.23.1 spirv-llvm-translator
 liblmdb.so.1 lmdb
 liblog4cplus-2.2.so.11 log4cplus
@@ -3240,7 +3240,7 @@ librt.so.1 glibc
 librttr_core.so.0.9.6 rttr
 libruby.so.4.0 ruby
 librunnermodelplugin.so krunner5
-librustc_driver-5efd5ef5b8067eef.so rust
+librustc_driver-c67f55691ec3b063.so rust
 libRusticlOpenCL.so.1 mesa
 librva.so normalize
 libsamba3-util-private-samba.so samba
@@ -3413,7 +3413,7 @@ libstartup-notification-1.so.0 startup-notification
 libstdc++.so.5 aaa_libraries
 libstdc++.so.6 aaa_libraries
 libstdc++.so.6 gcc-g++
-libstd-fc96e93b29025ad1.so rust
+libstd-d7a947995d9d5ef6.so rust
 libstellarsolver6.so.2 stellarsolver
 libstereo.so xmms
 libstunnel.so stunnel

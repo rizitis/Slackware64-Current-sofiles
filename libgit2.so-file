@@ -1,5 +1,9 @@
+libcom_err.so.2
 libcrypto.so.3
 libc.so.6
+libgssapi_krb5.so.2
+libk5crypto.so.3
+libkrb5.so.3
 libpcre.so.1
 libssh2.so.1
 libssl.so.3
