@@ -3649,7 +3649,7 @@ epic5	libncursesw.so.6	ncurses
 epic5	libpython3.14.so.1.0	python3
 epic5	libresolv.so.2	aaa_glibc-solibs
 epic5	libresolv.so.2	glibc
-epic5	libruby.so.4.0	ruby
+epic5	libruby.so.4.1	ruby
 epic5	libssl.so.3	openssl
 epic5	libssl.so.3	openssl-solibs
 epic5	libtinfo.so.6	aaa_libraries
@@ -6210,7 +6210,7 @@ graphviz	libQt6Gui.so.6	qt6
 graphviz	libQt6PrintSupport.so.6	qt6
 graphviz	libQt6Widgets.so.6	qt6
 graphviz	librsvg-2.so.2	librsvg
-graphviz	libruby.so.4.0	ruby
+graphviz	libruby.so.4.1	ruby
 graphviz	libsodium.so.26	libsodium
 graphviz	libstdc++.so.6	aaa_libraries
 graphviz	libstdc++.so.6	gcc-g++
@@ -20628,7 +20628,7 @@ marisa	libgcc_s.so.1	aaa_libraries
 marisa	libgcc_s.so.1	gcc
 marisa	libm.so.6	aaa_glibc-solibs
 marisa	libm.so.6	glibc
-marisa	libruby.so.4.0	ruby
+marisa	libruby.so.4.1	ruby
 marisa	libstdc++.so.6	aaa_libraries
 marisa	libstdc++.so.6	gcc-g++
 markdownpart	libc.so.6	aaa_glibc-solibs
@@ -26797,12 +26797,15 @@ samba	libpanelw.so.6	aaa_libraries
 samba	libpanelw.so.6	ncurses
 samba	libpopt.so.0	aaa_libraries
 samba	libpopt.so.0	popt
+samba	libpytalloc-util.cpython-314-x86-64-linux-gnu.so.2	talloc
 samba	libpython3.14.so.1.0	python3
 samba	libreadline.so.8	aaa_libraries
 samba	libreadline.so.8	readline
+samba	libtalloc.so.2	talloc
 samba	libtasn1.so.6	libtasn1
 samba	libtdb.so.1	aaa_libraries
 samba	libtdb.so.1	tdb
+samba	libtevent.so.0	tevent
 samba	libtinfo.so.6	aaa_libraries
 samba	libtinfo.so.6	ncurses
 samba	libtirpc.so.3	aaa_libraries
@@ -27853,7 +27856,7 @@ subversion	liblz4.so.1	lz4
 subversion	libmagic.so.1	file
 subversion	libm.so.6	aaa_glibc-solibs
 subversion	libm.so.6	glibc
-subversion	libruby.so.4.0	ruby
+subversion	libruby.so.4.1	ruby
 subversion	libsasl2.so.3	cyrus-sasl
 subversion	libsecret-1.so.0	libsecret
 subversion	libserf-1.so.1	serf

@@ -709,11 +709,9 @@ system-config-printer	import	dbus	PyQt6	guess
 system-config-printer	import	gi	pygobject3	guess
 sysvinit	exec	/usr/bin/mount	util-linux	guess
 sysvinit	exec	/usr/bin/sulogin	shadow	guess
-talloc	dlopen	talloc.cpython-314-x86_64-linux-gnu.so	samba	guess
 tar	exec	/usr/bin/rsh	netkit-rsh	guess
 tcsh	exec	/usr/bin/login	util-linux	guess
 telnet	exec	/usr/bin/login	util-linux	guess
-tevent	dlopen	_tevent.cpython-314-x86_64-linux-gnu.so	samba	guess
 tin	exec	/usr/bin/gpg	gnupg2	guess
 tin	exec	/usr/bin/ispell	ispell	guess
 tin	exec	/usr/bin/lpr	cups	guess
@@ -729,9 +727,9 @@ valgrind	dlopen	ld-linux.so.2	aaa_glibc-solibs	guess
 valgrind	dlopen	ld-linux-x86-64.so.2	aaa_glibc-solibs	guess
 valgrind	dlopen	libpthread.so.0	aaa_glibc-solibs	guess
 vim	dlopen	libpython3.14.so.1.0	python3	guess
-vim	dlopen	libruby.so.4.0	ruby	guess
+vim	dlopen	libruby.so.4.1	ruby	guess
 vim-gvim	dlopen	libpython3.14.so.1.0	python3	guess
-vim-gvim	dlopen	libruby.so.4.0	ruby	guess
+vim-gvim	dlopen	libruby.so.4.1	ruby	guess
 vulkan-sdk	dlopen	libXinerama.so.1	libXinerama	guess
 wlroots	exec	/usr/bin/Xwayland	xorg-server-xwayland	guess
 xapian-core	exec	/usr/bin/cat	coreutils	guess

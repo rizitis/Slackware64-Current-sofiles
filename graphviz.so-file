@@ -47,7 +47,7 @@ libQt6Gui.so.6
 libQt6PrintSupport.so.6
 libQt6Widgets.so.6
 librsvg-2.so.2
-libruby.so.4.0
+libruby.so.4.1
 libsodium.so.26
 libstdc++.so.6
 libtinfo.so.6
