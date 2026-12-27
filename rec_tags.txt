@@ -409,6 +409,7 @@ python-tomlkit
 python-trove-classifiers
 python-typogrify
 python-urllib3
+python-uv_build
 python-vcs_versioning
 python-versioneer
 python-webencodings
@@ -453,6 +454,7 @@ tdb
 tesseract
 tevent
 tidy-html5
+tinyxml2
 unicode-ucd
 usbredir
 utf8proc

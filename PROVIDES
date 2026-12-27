@@ -3508,6 +3508,7 @@ libtiffxx.so.6 libtiff
 libtime-basic-private-samba.so samba
 libtinfo.so.6 aaa_libraries
 libtinfo.so.6 ncurses
+libtinyxml2.so.11 tinyxml2
 libtirpc.so.3 aaa_libraries
 libtirpc.so.3 libtirpc
 libTix8.4.3.so tix

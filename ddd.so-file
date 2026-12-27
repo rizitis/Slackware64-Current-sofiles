@@ -7,6 +7,7 @@ libm.so.6
 libSM.so.6
 libstdc++.so.6
 libtinfo.so.6
+libtinyxml2.so.11
 libX11.so.6
 libXaw.so.7
 libXext.so.6

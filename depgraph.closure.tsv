@@ -4357,6 +4357,7 @@ ddd	libXrender	lib
 ddd	libXt	linked
 ddd	libxcb	lib
 ddd	motif	linked
+ddd	tinyxml2	linked
 ddd	util-linux	lib
 ddrescue	aaa_glibc-solibs	linked
 ddrescue	aaa_libraries	linked
@@ -34779,6 +34780,8 @@ python-typogrify	python-MarkupSafe	hint:import
 python-typogrify	python-smartypants	hint:import
 python-urllib3	brotli	hint:import
 python-urllib3	python-idna	hint:import
+python-uv_build	aaa_glibc-solibs	linked
+python-uv_build	aaa_libraries	linked
 python-vcs_versioning	python-packaging	hint:import
 python-vcs_versioning	python-setuptools	hint:import
 python-wheel	python-packaging	hint:import
@@ -37675,6 +37678,8 @@ tin	ngtcp2	lib
 tin	openssl	lib
 tin	openssl-solibs	lib
 tin	postfix	hint:exec
+tinyxml2	aaa_glibc-solibs	linked
+tinyxml2	aaa_libraries	linked
 tix	aaa_glibc-solibs	linked
 tix	libX11	linked
 tix	libXau	lib

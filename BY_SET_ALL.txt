@@ -743,6 +743,7 @@ l/python-tomlkit
 l/python-trove-classifiers
 l/python-typogrify
 l/python-urllib3
+l/python-uv_build
 l/python-vcs_versioning
 l/python-versioneer
 l/python-webencodings
@@ -787,6 +788,7 @@ l/tdb
 l/tesseract
 l/tevent
 l/tidy-html5
+l/tinyxml2
 l/unicode-ucd
 l/usbredir
 l/utf8proc

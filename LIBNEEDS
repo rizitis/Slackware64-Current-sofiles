@@ -35516,6 +35516,10 @@ libtiffxx.so.6	libz.so.1
 libtiffxx.so.6	libzstd.so.1
 libtime-basic-private-samba.so	libc.so.6
 libtinfo.so.6	libc.so.6
+libtinyxml2.so.11	libc.so.6
+libtinyxml2.so.11	libgcc_s.so.1
+libtinyxml2.so.11	libm.so.6
+libtinyxml2.so.11	libstdc++.so.6
 libtirpc.so.3	libcom_err.so.2
 libtirpc.so.3	libc.so.6
 libtirpc.so.3	libgssapi_krb5.so.2
