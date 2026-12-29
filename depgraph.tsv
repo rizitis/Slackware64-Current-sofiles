@@ -26684,6 +26684,8 @@ rsync	liblz4.so.1	lz4
 rsync	libpopt.so.0	aaa_libraries
 rsync	libpopt.so.0	popt
 rsync	libxxhash.so.0	xxHash
+rsync	libz.so.1	aaa_libraries
+rsync	libz.so.1	zlib
 rsync	libzstd.so.1	aaa_libraries
 rsync	libzstd.so.1	zstd
 rttr	libc.so.6	aaa_glibc-solibs

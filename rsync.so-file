@@ -5,4 +5,5 @@ libidn2.so.0
 liblz4.so.1
 libpopt.so.0
 libxxhash.so.0
+libz.so.1
 libzstd.so.1
