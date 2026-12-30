@@ -1715,7 +1715,7 @@ libjacknet.so.0 pipewire
 libjackserver.so.0 pipewire
 libjack.so.0 pipewire
 libjansson.so.4 jansson
-libjasper.so.7 jasper
+libjasper.so.8 jasper
 libjemalloc.so.2 jemalloc
 libJIS.so aaa_glibc-solibs
 libJIS.so glibc

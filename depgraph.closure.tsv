@@ -21111,6 +21111,7 @@ korganizer	zint	lib
 korganizer	zxing-cpp	lib
 kosmindoormap	aaa_glibc-solibs	linked
 kosmindoormap	aaa_libraries	linked
+kosmindoormap	abseil-cpp	linked
 kosmindoormap	brotli	lib
 kosmindoormap	cyrus-sasl	lib
 kosmindoormap	dbus	lib
@@ -21143,6 +21144,7 @@ kosmindoormap	ngtcp2	lib
 kosmindoormap	openssl	lib
 kosmindoormap	openssl-solibs	lib
 kosmindoormap	pcre2	lib
+kosmindoormap	protobuf	linked
 kosmindoormap	qt6	linked
 kosmindoormap	util-linux	lib
 kpackage	aaa_glibc-solibs	linked
@@ -30732,11 +30734,14 @@ netkit-rwho	aaa_glibc-solibs	linked
 netkit-timed	aaa_glibc-solibs	linked
 netpbm	aaa_glibc-solibs	linked
 netpbm	aaa_libraries	linked
+netpbm	brotli	lib
 netpbm	ghostscript	hint:exec
+netpbm	highway	lib
 netpbm	libX11	linked
 netpbm	libXau	lib
 netpbm	libXdmcp	lib
 netpbm	libdeflate	lib
+netpbm	libjxl	linked
 netpbm	libwebp	lib
 netpbm	libxcb	lib
 netpbm	libxml2	linked

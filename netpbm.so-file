@@ -1,7 +1,7 @@
 libc.so.6
 libjpeg.so.62
+libjxl.so.0.13
 libm.so.6
-libmvec.so.1
 libnetpbm.so.11
 libpng16.so.16
 libtiff.so.6
