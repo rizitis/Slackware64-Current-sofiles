@@ -3239,7 +3239,7 @@ librt.so.1 glibc
 librttr_core.so.0.9.6 rttr
 libruby.so.4.1 ruby
 librunnermodelplugin.so krunner5
-librustc_driver-c67f55691ec3b063.so rust
+librustc_driver-da78e24746805c88.so rust
 libRusticlOpenCL.so.1 mesa
 librva.so normalize
 libsamba3-util-private-samba.so samba
@@ -3409,10 +3409,11 @@ libssr-glinject.so ssr
 libss.so.2 e2fsprogs
 libstable-sort-private-samba.so samba
 libstartup-notification-1.so.0 startup-notification
+libstd-11c1ad16989e1219.so rust
+libstd-c25f17e8f0c93f87.so rust
 libstdc++.so.5 aaa_libraries
 libstdc++.so.6 aaa_libraries
 libstdc++.so.6 gcc-g++
-libstd-d7a947995d9d5ef6.so rust
 libstellarsolver6.so.2 stellarsolver
 libstereo.so xmms
 libstunnel.so stunnel
