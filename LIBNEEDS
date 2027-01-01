@@ -34162,6 +34162,10 @@ libslirp.so.0	libc.so.6
 libslirp.so.0	libglib-2.0.so.0
 libsmartcols.so.1	ld-linux-x86-64.so.2
 libsmartcols.so.1	libc.so.6
+libsmartmon.so.0	libc.so.6
+libsmartmon.so.0	libgcc_s.so.1
+libsmartmon.so.0	libm.so.6
+libsmartmon.so.0	libstdc++.so.6
 libsmbclient-raw-private-samba.so	libcliauth-private-samba.so
 libsmbclient-raw-private-samba.so	libcli-smb-common-private-samba.so
 libsmbclient-raw-private-samba.so	libc.so.6

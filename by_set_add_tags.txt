@@ -1,7 +1,6 @@
 t/texlive
 l/alsa-lib
 l/alsa-plugins
-l/ebook-tools
 l/gst-plugins-bad-free
 l/gst-plugins-base
 l/gst-plugins-good
@@ -19,6 +18,7 @@ l/speexdsp
 l/startup-notification
 l/suitesparse
 l/system-config-printer
+kde/ebook-tools
 x/fontconfig
 x/glew
 x/glu

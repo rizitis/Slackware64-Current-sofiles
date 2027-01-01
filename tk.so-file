@@ -6,5 +6,6 @@ libtk8.6.so
 libX11.so.6
 libXext.so.6
 libXft.so.2
+libXrender.so.1
 libXss.so.1
 libz.so.1

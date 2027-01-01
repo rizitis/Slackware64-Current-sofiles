@@ -1,7 +1,6 @@
 texlive
 alsa-lib
 alsa-plugins
-ebook-tools
 gst-plugins-bad-free
 gst-plugins-base
 gst-plugins-good
@@ -19,6 +18,7 @@ speexdsp
 startup-notification
 suitesparse
 system-config-printer
+ebook-tools
 fontconfig
 glew
 glu

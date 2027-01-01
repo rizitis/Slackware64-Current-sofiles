@@ -35969,6 +35969,10 @@ sc-im	openssl	lib
 sc-im	openssl-solibs	lib
 sc	aaa_glibc-solibs	linked
 sc	aaa_libraries	linked
+sccache	aaa_glibc-solibs	linked
+sccache	aaa_libraries	linked
+sccache	openssl	linked
+sccache	openssl-solibs	linked
 scdoc	aaa_glibc-solibs	linked
 scons	libxml2	hint:import
 scons	libxslt	hint:import
@@ -37703,7 +37707,7 @@ tk	libXau	lib
 tk	libXdmcp	lib
 tk	libXext	linked
 tk	libXft	linked
-tk	libXrender	lib
+tk	libXrender	linked
 tk	libxcb	lib
 tmux	aaa_glibc-solibs	linked
 tmux	aaa_libraries	linked

@@ -26967,6 +26967,16 @@ sassc	libstdc++.so.6	aaa_libraries
 sassc	libstdc++.so.6	gcc-g++
 sbc	libc.so.6	aaa_glibc-solibs
 sbc	libc.so.6	glibc
+sccache	libcrypto.so.3	openssl
+sccache	libcrypto.so.3	openssl-solibs
+sccache	libc.so.6	aaa_glibc-solibs
+sccache	libc.so.6	glibc
+sccache	libgcc_s.so.1	aaa_libraries
+sccache	libgcc_s.so.1	gcc
+sccache	libm.so.6	aaa_glibc-solibs
+sccache	libm.so.6	glibc
+sccache	libssl.so.3	openssl
+sccache	libssl.so.3	openssl-solibs
 scdoc	libc.so.6	aaa_glibc-solibs
 scdoc	libc.so.6	glibc
 sc-im	libc.so.6	aaa_glibc-solibs
@@ -28468,6 +28478,7 @@ tk	libm.so.6	glibc
 tk	libX11.so.6	libX11
 tk	libXext.so.6	libXext
 tk	libXft.so.2	libXft
+tk	libXrender.so.1	libXrender
 tk	libXss.so.1	libXScrnSaver
 tk	libz.so.1	aaa_libraries
 tk	libz.so.1	zlib

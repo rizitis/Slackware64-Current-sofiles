@@ -3323,6 +3323,7 @@ libslang.so.2 slang
 libslapi.so.2 openldap
 libslirp.so.0 libslirp
 libsmartcols.so.1 util-linux
+libsmartmon.so.0 smartmontools
 libsmbclient-raw-private-samba.so samba
 libsmbclient.so.0 samba
 libsmbconf.so.0 samba

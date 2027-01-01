@@ -107,6 +107,7 @@ d/libtool
 d/nasm
 d/oprofile
 d/p2c
+d/sccache
 d/subversion
 d/yasm
 n/alpine

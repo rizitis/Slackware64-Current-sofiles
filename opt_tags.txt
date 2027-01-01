@@ -107,6 +107,7 @@ libtool
 nasm
 oprofile
 p2c
+sccache
 subversion
 yasm
 alpine
